@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>17.2 Μετασχηματισμοί (transforms) (1)</title>
+  <style>
+.polaroid {
+  transform: rotate(-4deg);
+}
+ 
+.polaroid:nth-child(even) {
+  transform: rotate(3deg);
+}
+  </style>
+</head>
+<body>
+<div class="photos">
+  <figure class="polaroid"><img src="../images/lake.jpg" alt="Λίμνη"></figure>
+  <figure class="polaroid"><img src="../images/forest.jpg" alt="Δάσος"></figure>
+  <figure class="polaroid"><img src="../images/coast.jpg" alt="Παραλία"></figure>
+</div>
+</body>
+</html>

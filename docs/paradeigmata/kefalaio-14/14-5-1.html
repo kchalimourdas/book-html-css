@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>14.5 Ιδιότητες των items (1)</title>
+  <style>
+.search {
+  display: flex;
+  gap: 5px;
+}
+ 
+.search input {
+  flex: 1;          /* παίρνει όλο τον χώρο που περισσεύει */
+}
+ 
+.search button {
+  flex: none;       /* μένει όσο είναι */
+}
+  </style>
+</head>
+<body>
+<form class="search">
+  <input type="search" placeholder="Αναζήτηση διαδρομής...">
+  <button type="submit">Βρες</button>
+</form>
+</body>
+</html>

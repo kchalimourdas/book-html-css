@@ -2,6 +2,8 @@
 
 30 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
+Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/11](https://kchalimourdas.github.io/book-html-css/11/)
+
 ## 11.1 Έντονα, πλάγια, κεφαλαία
 
 - [01.css](01-entona-plagia-kefalaia/01.css) · CSS · `.badge {`

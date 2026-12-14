@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>18.2 Media queries (2)</title>
+  <style>
+@media print {
+  nav, aside, .chat-button { display: none; }   /* χωρίς μενού στην εκτύπωση */
+}
+ 
+@media (prefers-color-scheme: dark) {
+  body { background-color: #121212; color: #e8e8e8; }
+}
+  </style>
+</head>
+<body>
+<div class="banner"></div>
+</body>
+</html>

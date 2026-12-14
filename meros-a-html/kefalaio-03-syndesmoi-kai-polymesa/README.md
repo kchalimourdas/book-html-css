@@ -2,6 +2,8 @@
 
 17 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
+Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/3](https://kchalimourdas.github.io/book-html-css/3/)
+
 ## 3.1 Υπερσύνδεσμοι
 
 - [01.html](01-ypersyndesmoi/01.html) · HTML · `<a href="routes.html">Δες τις διαδρομές μας</a>`

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Δ.1 Συμβουλές που εμφανίζονται με το ποντίκι (tooltips) (1)</title>
+  <style>
+.tip {
+  position: relative;
+  border-bottom: 2px dotted #1f6f78;
+  cursor: help;
+}
+ 
+.tip-text {
+  position: absolute;
+  bottom: 130%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 220px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background-color: #0f4a50;
+  color: white;
+  font-size: 0.85rem;
+  text-align: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s;
+}
+ 
+.tip-text::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -6px;
+  border: 6px solid transparent;
+  border-top-color: #0f4a50;
+}
+ 
+.tip:hover .tip-text,
+.tip:focus .tip-text {
+  opacity: 1;
+  visibility: visible;
+}
+  </style>
+</head>
+<body>
+<p>Η διαδρομή είναι
+  <span class="tip" tabindex="0">επιπέδου Β<span class="tip-text">Για όσους
+    κάνουν ήδη 20 km χωρίς στάση</span></span>.
+</p>
+</body>
+</html>

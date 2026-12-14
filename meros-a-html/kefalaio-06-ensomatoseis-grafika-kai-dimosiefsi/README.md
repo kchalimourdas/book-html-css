@@ -2,6 +2,8 @@
 
 11 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
+Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/6](https://kchalimourdas.github.io/book-html-css/6/)
+
 ## Δημοσίευση με το GitHub Pages βήμα βήμα
 
 ### Α. Λογαριασμός

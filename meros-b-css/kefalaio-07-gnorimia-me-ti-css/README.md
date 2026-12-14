@@ -2,6 +2,8 @@
 
 21 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
+Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/7](https://kchalimourdas.github.io/book-html-css/7/)
+
 ## 7.2 Πώς γράφεται ένας κανόνας
 
 - [01.css](02-pos-grafetai-enas-kanonas/01.css) · CSS · `h1 {`

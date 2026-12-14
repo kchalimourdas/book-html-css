@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Δ.2 Αρίθμηση σελίδων (pagination) (1)</title>
+  <style>
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+ 
+.pagination a {
+  min-width: 40px;
+  padding: 8px 12px;
+  text-align: center;
+  text-decoration: none;
+  color: #1f6f78;
+  border: 1px solid #c9d8d8;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+ 
+.pagination a:hover {
+  background-color: #eaf2f2;
+}
+ 
+.pagination a.active {
+  background-color: #1f6f78;
+  border-color: #1f6f78;
+  color: white;
+}
+  </style>
+</head>
+<body>
+<nav class="pagination" aria-label="Σελίδες φωτογραφιών">
+  <a href="gallery-1.html">&laquo;</a>
+  <a href="gallery-1.html">1</a>
+  <a href="gallery-2.html" class="active" aria-current="page">2</a>
+  <a href="gallery-3.html">3</a>
+  <a href="gallery-3.html">&raquo;</a>
+</nav>
+</body>
+</html>

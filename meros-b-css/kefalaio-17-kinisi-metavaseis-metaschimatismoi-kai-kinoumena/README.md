@@ -2,6 +2,8 @@
 
 21 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
+Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/17](https://kchalimourdas.github.io/book-html-css/17/)
+
 ## 17.1 Μεταβάσεις (transitions)
 
 - [01.css](01-metavaseis-transitions/01.css) · CSS · `.like-button {`

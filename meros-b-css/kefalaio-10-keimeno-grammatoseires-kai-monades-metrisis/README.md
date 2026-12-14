@@ -2,6 +2,8 @@
 
 15 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
+Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/10](https://kchalimourdas.github.io/book-html-css/10/)
+
 ## Γραμματοσειρές από το Google Fonts βήμα βήμα
 
 1. Πήγαινε στο [fonts.google.com](https://fonts.google.com).

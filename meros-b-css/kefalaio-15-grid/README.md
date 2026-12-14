@@ -2,6 +2,8 @@
 
 21 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
+Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/15](https://kchalimourdas.github.io/book-html-css/15/)
+
 ## 15.1 Η βασική ιδέα
 
 - [01.css](01-i-vasiki-idea/01.css) · CSS · `.calendar {`

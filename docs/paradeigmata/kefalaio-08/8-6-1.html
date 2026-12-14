@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>8.6 Ο επιλογέας :has() (εμβάθυνση) (1)</title>
+  <style>
+/* οι κάρτες που έχουν φωτογραφία */
+.card:has(img) {
+  border: 2px solid teal;
+}
+ 
+/* το fieldset μέσα στο οποίο έχει επιλεγεί κάτι */
+fieldset:has(input:checked) {
+  background-color: honeydew;
+}
+  </style>
+</head>
+<body>
+<article class="card">
+  <img src="../images/lake.jpg" alt="Ποδηλατόδρομος δίπλα στη λίμνη">
+  <h3>Γύρος της λίμνης</h3>
+</article>
+<article class="card">
+  <h3>Νυχτερινή βόλτα</h3>
+</article>
+ 
+<fieldset>
+  <legend>Επίπεδο</legend>
+  <input type="radio" id="easy" name="level">
+  <label for="easy">Εύκολο</label>
+  <input type="radio" id="hard" name="level">
+  <label for="hard">Δύσκολο</label>
+</fieldset>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>10.4 Οι μονάδες em και rem (1)</title>
+  <style>
+html  { font-size: 16px; }
+.menu { font-size: 0.9em; }   /* εξωτερικό: 0.9 × 16 = 14.4px */
+                              /* εσωτερικό: 0.9 × 14.4 ≈ 13px */
+.menu li {
+  padding: 0.5em;             /* μισό από τα γράμματα του ίδιου του li */
+}
+  </style>
+</head>
+<body>
+<ul class="menu">
+  <li>Αρχική
+    <ul class="menu">
+      <li>Διαδρομές</li>
+    </ul>
+  </li>
+</ul>
+</body>
+</html>

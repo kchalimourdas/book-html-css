@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>11.6 Στυλ στις λίστες (3)</title>
+  <style>
+@counter-style weather {
+  system: cyclic;
+  symbols: "☀️" "⛅" "🌧️";
+  suffix: " ";
+}
+ 
+ul.forecast {
+  list-style: weather;
+}
+  </style>
+</head>
+<body>
+<ul class="forecast">
+  <li>Σάββατο: ηλιοφάνεια</li>
+  <li>Κυριακή: συννεφιά</li>
+  <li>Δευτέρα: βροχή</li>
+</ul>
+</body>
+</html>

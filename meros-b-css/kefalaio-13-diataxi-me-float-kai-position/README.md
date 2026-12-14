@@ -2,6 +2,8 @@
 
 19 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
+Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/13](https://kchalimourdas.github.io/book-html-css/13/)
+
 ## 13.2 Float: ένα στοιχείο που «επιπλέει»
 
 - [01.html](02-float-ena-stoicheio-pou-epipleei/01.html) · HTML · `<article>`

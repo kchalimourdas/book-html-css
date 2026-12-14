@@ -2,6 +2,8 @@
 
 25 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
+Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/2](https://kchalimourdas.github.io/book-html-css/2/)
+
 ## 2.1 Επικεφαλίδες, παράγραφοι και γενικά στοιχεία
 
 - [01.html](01-epikefalides-paragrafoi-kai-genika-stoicheia/01.html) · HTML · `<h1>Οδηγός για αρχάριους ποδηλάτες</h1>`

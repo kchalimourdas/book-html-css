@@ -2,6 +2,8 @@
 
 20 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
+Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/5](https://kchalimourdas.github.io/book-html-css/5/)
+
 ## 5.1 Τι είναι μια φόρμα
 
 - [01.html](01-ti-einai-mia-forma/01.html) · HTML · `<form action="/register" method="POST">`

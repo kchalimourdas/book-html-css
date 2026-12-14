@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>11.10 Κείμενο σε στήλες (εμβάθυνση) (1)</title>
+  <style>
+.news {
+  column-count: 3;
+  column-gap: 32px;
+  column-rule: 1px solid #c9d8d8;
+}
+ 
+.news h2 {
+  column-span: all;
+}
+  </style>
+</head>
+<body>
+<article class="news">
+  <h2>Νέα της ομάδας</h2>
+  <p>Η ομάδα μας μεγάλωσε και φέτος έχουμε 40 μέλη...</p>
+  <p>Τον Μάιο ετοιμάζουμε μεγάλη βόλτα στην παραλία...</p>
+</article>
+</body>
+</html>

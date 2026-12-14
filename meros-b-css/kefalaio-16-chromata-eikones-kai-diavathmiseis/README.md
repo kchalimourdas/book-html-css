@@ -2,6 +2,8 @@
 
 29 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
+Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/16](https://kchalimourdas.github.io/book-html-css/16/)
+
 ## 16.1 Πώς γράφουμε ένα χρώμα
 
 - [01.css](01-pos-grafoume-ena-chroma/01.css) · CSS · `.r  { color: rgb(255, 0, 0); }       /* μόνο κόκκινο φως */`

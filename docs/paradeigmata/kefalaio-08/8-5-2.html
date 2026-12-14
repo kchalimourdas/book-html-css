@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>8.5 Ψευδοκλάσεις (2)</title>
+  <style>
+/* Η κατάταξη του τουρνουά σκακιού: το 1ο, 2ο και 3ο παιδί */
+.ranking li:nth-child(1) { color: goldenrod; }
+.ranking li:nth-child(2) { color: silver; }
+.ranking li:nth-child(3) { color: peru; }
+ 
+/* Όλα τα στοιχεία του μενού εκτός από το τελευταίο έχουν διαχωριστικό */
+nav li:not(:last-child) {
+  border-right: 1px solid white;
+}
+  </style>
+</head>
+<body>
+<ol class="ranking">
+  <li>Μαρία</li>
+  <li>Γιάννης</li>
+  <li>Ελένη</li>
+  <li>Νίκος</li>
+</ol>
+<nav>
+  <ul>
+    <li><a href="index.html">Αρχική</a></li>
+    <li><a href="routes.html">Διαδρομές</a></li>
+    <li><a href="join.html">Εγγραφή</a></li>
+  </ul>
+</nav>
+</body>
+</html>

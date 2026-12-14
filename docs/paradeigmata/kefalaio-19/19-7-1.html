@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>19.7 Ενότητες που ανοίγουν και κλείνουν (1)</title>
+  <style>
+.faq {
+  border: 1px solid #c8d6d6;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+ 
+.faq summary {
+  padding: 12px 16px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #f4f9f9;
+}
+ 
+.faq[open] summary {
+  background-color: #1f6f78;   /* αλλάζει χρώμα όταν είναι ανοιχτό */
+  color: white;
+}
+ 
+.faq p {
+  padding: 0 16px;
+}
+  </style>
+</head>
+<body>
+<details class="faq">
+  <summary>Από ποια ηλικία μπορώ να γραφτώ;</summary>
+  <p>Από την Α' Λυκείου, με υπογραφή γονέα.</p>
+</details>
+</body>
+</html>

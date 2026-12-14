@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>11.11 Αυτόματη αρίθμηση με counters (εμβάθυνση) (1)</title>
+  <style>
+.steps {
+  counter-reset: step;
+  list-style: none;
+}
+ 
+.steps li {
+  counter-increment: step;
+}
+ 
+.steps li::before {
+  content: "Βήμα " counter(step) ": ";
+  font-weight: bold;
+  color: #e07a2f;
+}
+  </style>
+</head>
+<body>
+<ul class="steps">
+  <li>Φούσκωσε τα λάστιχα.</li>
+  <li>Λάδωσε την αλυσίδα.</li>
+  <li>Έλεγξε τα φρένα.</li>
+</ul>
+</body>
+</html>

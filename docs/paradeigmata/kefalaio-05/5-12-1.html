@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>5.12 Περισσότερα χαρακτηριστικά για τα πεδία (εμβάθυνση) (1)</title>
+</head>
+<body>
+<form action="/rent" method="POST">
+  <label for="club">Ομάδα:</label>
+  <input type="text" id="club" name="club" value="Δύο Ρόδες" readonly>
+ 
+  <label for="nick">Ψευδώνυμο:</label>
+  <input type="text" id="nick" name="nick" maxlength="12" autofocus>
+ 
+  <label for="hours">Ώρες ενοικίασης:</label>
+  <input type="number" id="hours" name="hours" min="1" max="8" step="1" value="2">
+ 
+  <label for="mail">Email:</label>
+  <input type="email" id="mail" name="mail" autocomplete="email">
+ 
+  <label for="helmet">Κράνος (δίνεται πάντα):</label>
+  <input type="checkbox" id="helmet" name="helmet" checked disabled>
+ 
+  <button type="submit">Κράτηση</button>
+</form>
+</body>
+</html>

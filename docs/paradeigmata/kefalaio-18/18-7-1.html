@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>18.7 Εικόνες για κάθε οθόνη (1)</title>
+  <style>
+img {
+  max-width: 100%;
+  height: auto;
+}
+  </style>
+</head>
+<body>
+<picture>
+  <source media="(min-width: 1000px)" srcset="../images/team-1600.jpg">
+  <source media="(min-width: 500px)" srcset="../images/team-960.jpg">
+  <img src="../images/team-480.jpg" alt="Η ομάδα Δύο Ρόδες στη γραμμή εκκίνησης">
+</picture>
+</body>
+</html>

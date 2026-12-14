@@ -2,6 +2,8 @@
 
 20 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
+Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/8](https://kchalimourdas.github.io/book-html-css/8/)
+
 ## 8.1 Ομάδες επιλογέων και συνδυασμοί
 
 - [01.css](01-omades-epilogeon-kai-syndyasmoi/01.css) · CSS · `h1, h2, h3 {`

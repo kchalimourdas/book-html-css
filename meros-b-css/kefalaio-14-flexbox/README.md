@@ -2,6 +2,8 @@
 
 18 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
+Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/14](https://kchalimourdas.github.io/book-html-css/14/)
+
 ## 14.1 Η βασική ιδέα
 
 - [01.html](01-i-vasiki-idea/01.html) · HTML · `<div class="shelf">`

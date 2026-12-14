@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>18.10 Container queries (εμβάθυνση) (1)</title>
+  <style>
+.layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+ 
+main, aside {
+  container-type: inline-size;  /* τα παιδιά τους «ρωτούν» το πλάτος τους */
+}
+ 
+.route-card img {
+  width: 100%;
+}
+ 
+/* Μόνο όταν το δοχείο έχει πλάτος τουλάχιστον 450px */
+@container (min-width: 450px) {
+  .route-card {
+    display: flex;
+    gap: 16px;
+  }
+  .route-card img {
+    width: 180px;
+  }
+}
+  </style>
+</head>
+<body>
+<div class="layout">
+  <main>
+    <article class="route-card">
+      <img src="../images/lake.jpg" alt="Ποδηλατόδρομος δίπλα στη λίμνη">
+      <div>
+        <h3>Γύρος της λίμνης</h3>
+        <p>12 km, εύκολη</p>
+      </div>
+    </article>
+  </main>
+  <aside>
+    <article class="route-card">
+      <img src="../images/lake.jpg" alt="Ποδηλατόδρομος δίπλα στη λίμνη">
+      <div>
+        <h3>Γύρος της λίμνης</h3>
+        <p>12 km, εύκολη</p>
+      </div>
+    </article>
+  </aside>
+</div>
+</body>
+</html>

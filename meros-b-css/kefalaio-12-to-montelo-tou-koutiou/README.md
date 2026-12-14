@@ -2,6 +2,8 @@
 
 29 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
+Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/12](https://kchalimourdas.github.io/book-html-css/12/)
+
 ## 12.3 Όταν το περιεχόμενο δεν χωράει: overflow
 
 - [01.css](03-otan-to-periechomeno-den-choraei-overflow/01.css) · CSS · `.chat-box {`

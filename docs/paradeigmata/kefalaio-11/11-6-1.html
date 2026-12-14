@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>11.6 Στυλ στις λίστες (1)</title>
+  <style>
+ol.chapters {
+  list-style-type: upper-roman;   /* I, II, III, ... */
+}
+ 
+ul.checklist {
+  list-style-image: url("../images/check.png");
+}
+ 
+nav ul {
+  list-style: none;  /* χωρίς κουκκίδες, πολύ συχνό στα μενού */
+}
+  </style>
+</head>
+<body>
+<ol class="chapters">
+  <li>Εξοπλισμός</li>
+  <li>Ασφάλεια</li>
+  <li>Διαδρομές</li>
+</ol>
+<ul class="checklist">
+  <li>Κράνος</li>
+  <li>Νερό</li>
+</ul>
+</body>
+</html>

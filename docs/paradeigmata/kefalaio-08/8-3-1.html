@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>8.3 Επιλογείς με βάση τα χαρακτηριστικά (1)</title>
+  <style>
+input[type="email"],
+input[type="tel"] {
+  background-color: aliceblue;
+}
+ 
+a[href$=".pdf"]::after {
+  content: " (PDF)";
+  font-size: 0.8em;
+}
+  </style>
+</head>
+<body>
+<form>
+  <input type="email" placeholder="Email">
+  <input type="tel" placeholder="Τηλέφωνο">
+  <input type="text" placeholder="Όνομα">
+</form>
+<a href="kanones.pdf">Οι κανόνες της ομάδας</a>
+</body>
+</html>

@@ -2,6 +2,8 @@
 
 9 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
+Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/4](https://kchalimourdas.github.io/book-html-css/4/)
+
 ## 4.1 Ο πρώτος πίνακας
 
 - [01.html](01-o-protos-pinakas/01.html) · HTML · `<table>`

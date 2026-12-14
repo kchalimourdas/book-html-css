@@ -2,6 +2,8 @@
 
 19 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
+Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/19](https://kchalimourdas.github.io/book-html-css/19/)
+
 ## 19.1 Οριζόντιο και κάθετο μενού
 
 - [01.html](01-orizontio-kai-katheto-menou/01.html) · HTML · `<nav class="side-menu">`

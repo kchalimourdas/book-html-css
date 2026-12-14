@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>6.5 Μια πρώτη ματιά στη JavaScript (εμβάθυνση) (1)</title>
+</head>
+<body>
+<p id="today">Πάτα το κουμπί για να δεις τη σημερινή ημερομηνία.</p>
+<button type="button" onclick="showDate()">Τι μέρα είναι;</button>
+ 
+<script>
+  function showDate() {
+    const text = new Date().toLocaleDateString("el-GR");
+    document.getElementById("today").textContent = "Σήμερα είναι " + text;
+  }
+</script>
+<noscript>Για το κουμπί αυτό χρειάζεται JavaScript.</noscript>
+</body>
+</html>

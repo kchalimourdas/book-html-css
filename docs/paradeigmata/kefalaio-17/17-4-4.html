@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>17.4 Κινούμενα σχέδια (animations) (4)</title>
+  <style>
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+ 
+.wheel-loader {
+  width: 50px;
+  height: 50px;
+  border: 6px dotted teal;
+  border-radius: 50%;
+  animation: spin 1.5s linear infinite;
+}
+  </style>
+</head>
+<body>
+<div class="wheel-loader"></div>
+</body>
+</html>
