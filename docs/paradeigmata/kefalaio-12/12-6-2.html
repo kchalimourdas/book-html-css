@@ -5,6 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>12.6 Καμπύλες γωνίες και σκιές (2)</title>
   <style>
+/* από το προηγούμενο παράδειγμα της ενότητας */
+.card {
+  border-radius: 12px;
+}
+ 
+.member-photo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;          /* τέλειος κύκλος */
+}
+ 
+.speech-bubble {
+  border-radius: 20px 20px 20px 0;   /* όλες καμπύλες εκτός από κάτω-αριστερά */
+}
+ 
 .card {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
@@ -18,7 +33,8 @@
 <div class="card">
   <img class="member-photo" src="../images/maria.jpg" alt="Η Μαρία">
   <p class="speech-bubble">Γεια σας, είμαι η Μαρία!</p>
-  <input class="search-field" type="search" placeholder="Αναζήτηση">
+  <input class="search-field" type="search" placeholder="Αναζήτηση"
+         aria-label="Αναζήτηση">
 </div>
 </body>
 </html>

@@ -22,7 +22,7 @@
 
 - [askisi-01-1.html](askiseis/askisi-01-1.html) · HTML · `<article class="card">`
 - [askisi-01-2.css](askiseis/askisi-01-2.css) · CSS · `.card {`
-- [askisi-02-1.html](askiseis/askisi-02-1.html) · HTML · `<html>`
+- [askisi-02-1.html](askiseis/askisi-02-1.html) · HTML · `<!DOCTYPE html>`
 - [askisi-02-2.css](askiseis/askisi-02-2.css) · CSS · `body {`
 - [askisi-03.css](askiseis/askisi-03.css) · CSS · `.cards {`
 

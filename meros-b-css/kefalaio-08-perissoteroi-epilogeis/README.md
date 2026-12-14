@@ -28,7 +28,7 @@
 ## 8.5 Ψευδοκλάσεις
 
 - [01.css](05-psevdoklaseis/01.css) · CSS · `button:hover {`
-- [02.html](05-psevdoklaseis/02.html) · HTML · `<input type="email" placeholder="Γράψε το email σου">`
+- [02.html](05-psevdoklaseis/02.html) · HTML · `<label for="txtEmail">Email:</label>`
 - [03.css](05-psevdoklaseis/03.css) · CSS · `/* Η κατάταξη του τουρνουά σκακιού: το 1ο, 2ο και 3ο παιδί */`
 - [04.html](05-psevdoklaseis/04.html) · HTML · `<ol class="ranking">`
 - [05.html](05-psevdoklaseis/05.html) · HTML · `<article>`
