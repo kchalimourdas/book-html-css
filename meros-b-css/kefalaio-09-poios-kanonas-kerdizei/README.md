@@ -2,8 +2,6 @@
 
 11 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
-Η σελίδα του κεφαλαίου, με τα παραδείγματα έτοιμα να ανοίξουν: [emfanise.gr/9](https://emfanise.gr/9)
-
 ## 9.1 Εξειδίκευση
 
 - [01.html](01-exeidikefsi/01.html) · HTML · `<section id="routes" class="list">`

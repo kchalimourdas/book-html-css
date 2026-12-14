@@ -2,8 +2,6 @@
 
 19 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
-Η σελίδα του κεφαλαίου, με τα παραδείγματα έτοιμα να ανοίξουν: [emfanise.gr/19](https://emfanise.gr/19)
-
 ## 19.1 Οριζόντιο και κάθετο μενού
 
 - [01.html](01-orizontio-kai-katheto-menou/01.html) · HTML · `<nav class="side-menu">`

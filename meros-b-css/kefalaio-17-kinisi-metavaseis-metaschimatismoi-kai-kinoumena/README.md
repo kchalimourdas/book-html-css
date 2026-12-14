@@ -2,8 +2,6 @@
 
 21 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
-Η σελίδα του κεφαλαίου, με τα παραδείγματα έτοιμα να ανοίξουν: [emfanise.gr/17](https://emfanise.gr/17)
-
 ## 17.1 Μεταβάσεις (transitions)
 
 - [01.css](01-metavaseis-transitions/01.css) · CSS · `.like-button {`

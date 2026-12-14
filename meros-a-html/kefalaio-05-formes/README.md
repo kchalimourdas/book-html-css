@@ -2,8 +2,6 @@
 
 20 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
-Η σελίδα του κεφαλαίου, με τα παραδείγματα έτοιμα να ανοίξουν: [emfanise.gr/5](https://emfanise.gr/5)
-
 ## 5.1 Τι είναι μια φόρμα
 
 - [01.html](01-ti-einai-mia-forma/01.html) · HTML · `<form action="/register" method="POST">`

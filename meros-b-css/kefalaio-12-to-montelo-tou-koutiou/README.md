@@ -2,8 +2,6 @@
 
 29 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
-Η σελίδα του κεφαλαίου, με τα παραδείγματα έτοιμα να ανοίξουν: [emfanise.gr/12](https://emfanise.gr/12)
-
 ## 12.3 Όταν το περιεχόμενο δεν χωράει: overflow
 
 - [01.css](03-otan-to-periechomeno-den-choraei-overflow/01.css) · CSS · `.chat-box {`

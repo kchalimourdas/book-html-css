@@ -15,7 +15,7 @@ meros-a-html/                Μέρος Α: Κεφάλαια 1–6
     luseis/askisi-03.html    η λύση της Άσκησης 3 από το Παράρτημα Γ
     README.md                ο κατάλογος του κεφαλαίου
 meros-b-css/                 Μέρος Β: Κεφάλαια 7–19
-teliko-ergo/                 Κεφάλαιο 20: το τελικό έργο «Δύο Ρόδες»
+teliko-ergo/                 Κεφάλαιο 20: το τελικό έργο «Δύο Ρόδες» και το αρχείο εκκίνησης
 parartimata/                 Παράρτημα Α (Sass) και Παράρτημα Δ
 images/                      οι εικόνες των παραδειγμάτων
 LICENSE                      η άδεια χρήσης (MIT)
@@ -59,13 +59,26 @@ LICENSE                      η άδεια χρήσης (MIT)
 - [Παράρτημα Α. Μια ματιά στη Sass](parartimata/parartima-a-mia-matia-sti-sass/) · 4 κώδικες
 - [Παράρτημα Δ. Ακόμα έτοιμα κομμάτια](parartimata/parartima-d-akoma-etoima-kommatia/) · 7 κώδικες
 
+## Βήμα βήμα
+
+Οδηγίες για όσα αλλάζουν συχνά στο διαδίκτυο, στο README του κεφαλαίου τους:
+
+- [Εγκατάσταση του VS Code και επεκτάσεις](meros-a-html/kefalaio-01-gnorimia-me-tin-html/) (Κεφάλαιο 1)
+- [Δημοσίευση με το GitHub Pages](meros-a-html/kefalaio-06-ensomatoseis-grafika-kai-dimosiefsi/) (Κεφάλαιο 6)
+- [Γραμματοσειρές από το Google Fonts](meros-b-css/kefalaio-10-keimeno-grammatoseires-kai-monades-metrisis/) (Κεφάλαιο 10)
+- [Δοκιμή σε οθόνη κινητού](meros-b-css/kefalaio-18-selides-gia-kathe-othoni-responsive-design/) (Κεφάλαιο 18)
+- [Η Sass στον υπολογιστή σου](parartimata/parartima-a-mia-matia-sti-sass/) (Παράρτημα Α)
+- [Το αρχείο εκκίνησης του τελικού έργου](teliko-ergo/kefalaio-20-to-teliko-ergo-dyo-rodes/) (Κεφάλαιο 20)
+
+Κάθε κεφάλαιο του βιβλίου έχει στην αρχή έναν κωδικό QR που ανοίγει τον φάκελό του εδώ.
+
 ## Πώς τα δοκιμάζεις
 
 - Τα αρχεία `.html` ανοίγουν με διπλό κλικ σε οποιονδήποτε browser. Πολλά είναι κομμάτια σελίδας και όχι ολόκληρες σελίδες, οπότε τα βάζεις μέσα στο `<body>` μιας δικής σου σελίδας.
 - Τα αρχεία `.css` τα βάζεις σε ένα `style.css` που συνδέεις με `<link>`, ή μέσα σε ένα `<style>`. Όταν ένα παράδειγμα CSS συνοδεύεται από HTML, η HTML είναι το επόμενο αρχείο του ίδιου φακέλου.
 - Τα αρχεία `.scss` του Παραρτήματος Α χρειάζονται πρώτα μετατροπή σε CSS με τη Sass.
 
-Έτοιμα, ολοκληρωμένα παραδείγματα που ανοίγουν κατευθείαν θα βρεις στο [emfanise.gr](https://emfanise.gr).
+Για να τα έχεις όλα στον υπολογιστή σου, πάτα το πράσινο κουμπί **Code** και μετά **Download ZIP**.
 
 ## Εικόνες
 

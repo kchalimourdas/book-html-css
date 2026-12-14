@@ -2,8 +2,6 @@
 
 19 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
-Η σελίδα του κεφαλαίου, με τα παραδείγματα έτοιμα να ανοίξουν: [emfanise.gr/13](https://emfanise.gr/13)
-
 ## 13.2 Float: ένα στοιχείο που «επιπλέει»
 
 - [01.html](02-float-ena-stoicheio-pou-epipleei/01.html) · HTML · `<article>`

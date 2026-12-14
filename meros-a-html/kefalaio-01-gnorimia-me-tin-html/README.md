@@ -2,7 +2,31 @@
 
 11 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
-Η σελίδα του κεφαλαίου, με τα παραδείγματα έτοιμα να ανοίξουν: [emfanise.gr/1](https://emfanise.gr/1)
+## Το VS Code βήμα βήμα
+
+### Εγκατάσταση στα Windows
+
+1. Πήγαινε στο [code.visualstudio.com](https://code.visualstudio.com) και πάτα **Download for Windows**.
+2. Άνοιξε το αρχείο που κατέβηκε. Δέξου τους όρους (**I accept the agreement**) και πάτα **Next**.
+3. Στην οθόνη **Select Additional Tasks** τσέκαρε και τα δύο **Add "Open with Code" action…**. Έτσι, με δεξί κλικ σε έναν φάκελο, θα τον ανοίγεις κατευθείαν στο VS Code.
+4. Πάτα **Install** και στο τέλος **Finish**.
+
+### Εγκατάσταση σε Mac
+
+1. Από το [code.visualstudio.com](https://code.visualstudio.com) πάτα **Download for macOS**.
+2. Άνοιξε το αρχείο .zip και σύρε το **Visual Studio Code** στον φάκελο **Applications** (Εφαρμογές).
+
+Το βιβλίο γράφει τα μενού στα αγγλικά (π.χ. **File → Open Folder**), γι' αυτό σου προτείνουμε να κρατήσεις το VS Code στα αγγλικά.
+
+### Οι επεκτάσεις που σου προτείνουμε
+
+Οι επεκτάσεις βρίσκονται στο εικονίδιο **Extensions** της αριστερής μπάρας ή με <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd>. Γράφεις το όνομα στην αναζήτηση και πατάς **Install**.
+
+1. **Live Preview** (της Microsoft). Άνοιξε ένα αρχείο .html, πάτα <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>, γράψε _Live Preview_ και διάλεξε **Show Preview**. Η σελίδα ανανεώνεται μόνη της σε κάθε αποθήκευση.
+2. Εναλλακτικά, **Live Server**. Πάτα **Go Live** στην κάτω μπάρα και η σελίδα ανοίγει στον browser σου.
+3. **W3C Web Validator**, για να ελέγχεις τη σελίδα σου (ενότητα 2.7).
+
+_Οι οθόνες των εφαρμογών αλλάζουν συχνά. Τελευταία ενημέρωση: Δεκέμβριος 2026._
 
 ## 1.4 Η πρώτη μας σελίδα
 
