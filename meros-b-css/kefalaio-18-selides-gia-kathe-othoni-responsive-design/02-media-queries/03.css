@@ -1,0 +1,7 @@
+@media print {
+  nav, aside, .chat-button { display: none; }   /* χωρίς μενού στην εκτύπωση */
+}
+
+@media (prefers-color-scheme: dark) {
+  body { background-color: #121212; color: #e8e8e8; }
+}

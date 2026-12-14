@@ -1,0 +1,11 @@
+ol.chapters {
+  list-style-type: upper-roman;   /* I, II, III, ... */
+}
+
+ul.checklist {
+  list-style-image: url("../images/check.png");
+}
+
+nav ul {
+  list-style: none;  /* χωρίς κουκκίδες, πολύ συχνό στα μενού */
+}

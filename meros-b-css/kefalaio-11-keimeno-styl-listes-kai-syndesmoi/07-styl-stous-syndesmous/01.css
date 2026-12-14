@@ -1,0 +1,21 @@
+a:link {
+  color: teal;
+  text-decoration: none;
+}
+
+a:visited {
+  color: darkslategray;
+}
+
+a:focus {
+  outline: 2px dashed darkorange;
+}
+
+a:hover {
+  color: darkorange;
+  text-decoration: underline;
+}
+
+a:active {
+  color: firebrick;
+}

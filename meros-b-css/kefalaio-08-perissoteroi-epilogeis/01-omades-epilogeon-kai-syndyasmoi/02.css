@@ -1,0 +1,4 @@
+/* Μόνο οι παράγραφοι που έχουν την κλάση warning */
+p.warning {
+  color: firebrick;
+}

@@ -1,0 +1,8 @@
+.mountain-banner {
+  height: 350px;
+  background-color: #2f4f4f;                 /* αν δεν φορτώσει η εικόνα */
+  background-image: url("../images/mountain.jpg");
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+}

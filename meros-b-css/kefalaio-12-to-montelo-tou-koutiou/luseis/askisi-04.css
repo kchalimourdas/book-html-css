@@ -1,0 +1,30 @@
+* {
+  box-sizing: border-box;
+}
+
+.page {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+header,
+footer {
+  padding: 15px 20px;
+  background-color: var(--main-color);
+  color: white;
+}
+
+.route-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 12px;
+}
+
+nav a {
+  display: inline-block;
+  padding: 8px 14px;
+}
+
+nav li {
+  display: inline;                 /* τα στοιχεία του μενού σε μία γραμμή */
+}

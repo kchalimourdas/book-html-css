@@ -1,0 +1,37 @@
+.scene {
+  width: 220px;
+  height: 140px;
+  perspective: 800px;
+}
+
+.flashcard {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;   /* τα παιδιά μένουν στον 3Δ χώρο */
+  transition: transform 0.7s;
+}
+
+.scene:hover .flashcard {
+  transform: rotateY(180deg);
+}
+
+.face {
+  position: absolute;
+  inset: 0;                       /* top, right, bottom, left: 0 */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  text-align: center;
+  border-radius: 10px;
+  backface-visibility: hidden;    /* κρύβει την «πλάτη» κάθε όψης */
+}
+
+.front { background-color: lightyellow; }
+
+.back {
+  background-color: teal;
+  color: white;
+  transform: rotateY(180deg);    /* η πίσω όψη είναι αρχικά γυρισμένη */
+}

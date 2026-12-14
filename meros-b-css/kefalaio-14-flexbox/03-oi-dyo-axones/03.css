@@ -1,0 +1,6 @@
+.welcome-screen {
+  display: flex;
+  justify-content: center;  /* οριζόντια στο κέντρο */
+  align-items: center;      /* κάθετα στο κέντρο */
+  height: 100vh;
+}

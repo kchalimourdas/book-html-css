@@ -1,0 +1,26 @@
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.pagination a {
+  min-width: 40px;
+  padding: 8px 12px;
+  text-align: center;
+  text-decoration: none;
+  color: #1f6f78;
+  border: 1px solid #c9d8d8;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.pagination a:hover {
+  background-color: #eaf2f2;
+}
+
+.pagination a.active {
+  background-color: #1f6f78;
+  border-color: #1f6f78;
+  color: white;
+}

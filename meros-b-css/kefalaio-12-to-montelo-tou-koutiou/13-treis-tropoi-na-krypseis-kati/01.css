@@ -1,0 +1,11 @@
+.gone {
+  display: none;
+}
+
+.invisible {
+  visibility: hidden;
+}
+
+.transparent {
+  opacity: 0;
+}

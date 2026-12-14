@@ -1,0 +1,8 @@
+.card {
+  width: 300px;
+  padding: 20px;
+  border-width: 2px;
+  border-color: teal;
+  border-radius: 12px;
+  margin: auto 0;
+}

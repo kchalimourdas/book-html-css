@@ -1,0 +1,14 @@
+body {
+  display: grid;
+  grid-template-columns: 180px 1fr 220px;
+  grid-template-areas:
+    "head head  head"
+    "menu story notes"
+    "foot foot";
+}
+
+header { grid-area: "head"; }
+nav    { grid-area: menu; }
+main   { grid-area: story; }
+aside  { grid-area: note; }
+footer { grid-area: foot; }

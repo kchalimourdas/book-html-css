@@ -1,0 +1,6 @@
+.heart {
+  display: inline-block;
+  animation-name: heartbeat;
+  animation-duration: 1.2s;
+  animation-iteration-count: infinite;
+}

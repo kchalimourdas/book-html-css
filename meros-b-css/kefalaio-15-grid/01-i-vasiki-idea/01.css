@@ -1,0 +1,5 @@
+.calendar {
+  display: grid;
+  grid-template-columns: 80px 80px 80px 80px 80px 80px 80px;  /* 7 ημέρες */
+  grid-template-rows: 40px 80px 80px 80px 80px 80px;         /* τίτλοι + 5 εβδομάδες */
+}

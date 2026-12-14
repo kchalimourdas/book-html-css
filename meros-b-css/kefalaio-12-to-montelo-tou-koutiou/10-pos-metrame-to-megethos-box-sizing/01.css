@@ -1,0 +1,7 @@
+.ticket {
+  width: 300px;
+  padding: 20px;
+  border: 5px solid teal;
+  margin: 30px;
+  background-color: lightcyan;
+}

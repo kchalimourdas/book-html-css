@@ -1,0 +1,10 @@
+.route-title {
+  width: 220px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.long-link {
+  overflow-wrap: break-word;
+}

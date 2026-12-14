@@ -1,0 +1,20 @@
+:root {
+  --accent: #f4a259;
+}
+
+nav ul {
+  list-style: none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+.distance::after {
+  content: " km";
+}

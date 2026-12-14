@@ -1,0 +1,22 @@
+.faq {
+  border: 1px solid #c8d6d6;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.faq summary {
+  padding: 12px 16px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #f4f9f9;
+}
+
+.faq[open] summary {
+  background-color: #1f6f78;   /* αλλάζει χρώμα όταν είναι ανοιχτό */
+  color: white;
+}
+
+.faq p {
+  padding: 0 16px;
+}

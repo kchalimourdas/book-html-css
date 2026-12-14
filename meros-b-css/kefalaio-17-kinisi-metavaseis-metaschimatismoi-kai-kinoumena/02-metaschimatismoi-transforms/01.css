@@ -1,0 +1,7 @@
+.polaroid {
+  transform: rotate(-4deg);
+}
+
+.polaroid:nth-child(even) {
+  transform: rotate(3deg);
+}

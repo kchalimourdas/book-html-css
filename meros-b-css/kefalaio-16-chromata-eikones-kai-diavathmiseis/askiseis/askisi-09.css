@@ -1,0 +1,10 @@
+.hero {
+  height: 400px;
+  background-image: url("images/ride.jpg"),
+                    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.2));
+  background-size: contain;
+}
+
+.hero h1 {
+  color: #fffff;
+}

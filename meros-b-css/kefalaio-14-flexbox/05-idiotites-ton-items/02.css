@@ -1,0 +1,12 @@
+.search {
+  display: flex;
+  gap: 5px;
+}
+
+.search input {
+  flex: 1;          /* παίρνει όλο τον χώρο που περισσεύει */
+}
+
+.search button {
+  flex: none;       /* μένει όσο είναι */
+}

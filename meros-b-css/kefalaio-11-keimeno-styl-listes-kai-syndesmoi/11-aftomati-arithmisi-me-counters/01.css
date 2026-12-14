@@ -1,0 +1,14 @@
+.steps {
+  counter-reset: step;
+  list-style: none;
+}
+
+.steps li {
+  counter-increment: step;
+}
+
+.steps li::before {
+  content: "Βήμα " counter(step) ": ";
+  font-weight: bold;
+  color: #e07a2f;
+}

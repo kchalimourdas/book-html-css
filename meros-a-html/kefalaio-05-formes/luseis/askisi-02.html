@@ -1,0 +1,45 @@
+<form action="/join" method="POST">
+  <fieldset>
+    <legend>Στοιχεία μαθητή</legend>
+    <label for="txtFirst">Όνομα:</label>
+    <input type="text" id="txtFirst" name="firstName" required>
+    <label for="txtLast">Επώνυμο:</label>
+    <input type="text" id="txtLast" name="lastName" required>
+    <label for="slClass">Τάξη:</label>
+    <select id="slClass" name="schoolClass" required>
+      <option value="">-- Διάλεξε --</option>
+      <option value="a">Α' Λυκείου</option>
+      <option value="b">Β' Λυκείου</option>
+      <option value="c">Γ' Λυκείου</option>
+    </select>
+    <label for="numAge">Ηλικία:</label>
+    <input type="number" id="numAge" name="age" min="15" max="18" required>
+  </fieldset>
+
+  <fieldset>
+    <legend>Στοιχεία γονέα</legend>
+    <label for="txtParentEmail">Email γονέα:</label>
+    <input type="email" id="txtParentEmail" name="parentEmail" required>
+    <label for="txtMobile">Κινητό γονέα:</label>
+    <input type="tel" id="txtMobile" name="mobile" pattern="69[0-9]{8}"
+           placeholder="69xxxxxxxx">
+  </fieldset>
+
+  <fieldset>
+    <legend>Προτιμήσεις</legend>
+    <p>Ποιες βόλτες προτιμάς;</p>
+    <input type="radio" id="rdShort" name="rideLength" value="short" checked>
+    <label for="rdShort">Μικρές</label>
+    <input type="radio" id="rdLong" name="rideLength" value="long">
+    <label for="rdLong">Μεγάλες</label>
+    <p>Εξοπλισμός:</p>
+    <input type="checkbox" id="chkBike" name="bike" value="yes">
+    <label for="chkBike">Έχω δικό μου ποδήλατο</label>
+    <input type="checkbox" id="chkHelmet" name="helmet" value="yes">
+    <label for="chkHelmet">Έχω κράνος</label>
+    <p><label for="txtComments">Σχόλια:</label></p>
+    <textarea id="txtComments" name="comments" rows="4" cols="40"></textarea>
+  </fieldset>
+
+  <button type="submit">Εγγραφή</button>
+</form>

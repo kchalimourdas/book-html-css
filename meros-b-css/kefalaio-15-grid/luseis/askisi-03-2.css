@@ -1,0 +1,12 @@
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 60px);
+  grid-auto-rows: 60px;
+  gap: 8px;
+}
+
+.call {
+  grid-column: 1 / -1;     /* όλο το πλάτος */
+  background-color: seagreen;
+  color: white;
+}

@@ -1,0 +1,9 @@
+/* Η κατάταξη του τουρνουά σκακιού: το 1ο, 2ο και 3ο παιδί */
+.ranking li:nth-child(1) { color: goldenrod; }
+.ranking li:nth-child(2) { color: silver; }
+.ranking li:nth-child(3) { color: peru; }
+
+/* Όλα τα στοιχεία του μενού εκτός από το τελευταίο έχουν διαχωριστικό */
+nav li:not(:last-child) {
+  border-right: 1px solid white;
+}

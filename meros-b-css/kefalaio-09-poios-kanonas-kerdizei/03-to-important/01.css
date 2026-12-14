@@ -1,0 +1,7 @@
+p {
+  color: black !important;
+}
+
+#intro {
+  color: red;  /* χάνει, παρότι είναι id */
+}

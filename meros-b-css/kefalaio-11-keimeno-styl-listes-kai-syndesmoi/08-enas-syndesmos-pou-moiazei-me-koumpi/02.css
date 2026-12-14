@@ -1,0 +1,18 @@
+.cta {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 30px;
+  background-color: darkorange;
+  color: white;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.cta:hover {
+  background-color: chocolate;
+}
+
+.cta:active {
+  transform: scale(0.95);
+}

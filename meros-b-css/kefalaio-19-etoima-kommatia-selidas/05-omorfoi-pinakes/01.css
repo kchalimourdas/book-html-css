@@ -1,0 +1,39 @@
+table {
+  width: 100%;
+  border-collapse: collapse;   /* ενώνει τα διπλά περιγράμματα σε ένα */
+}
+
+caption {
+  font-weight: bold;
+  padding: 10px;
+}
+
+th, td {
+  padding: 10px 15px;
+  text-align: left;
+  border-bottom: 1px solid #dddddd;
+}
+
+thead th {
+  background-color: #1f6f78;
+  color: white;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f4f9f9;   /* «ριγέ» γραμμές */
+}
+
+tbody tr:hover {
+  background-color: #ffe9d2;
+}
+
+td,
+thead th:not(:first-child) {
+  text-align: right;           /* οι αριθμοί και οι τίτλοι τους δεξιά */
+  font-variant-numeric: tabular-nums;
+}
+
+tfoot {
+  font-weight: bold;
+  border-top: 2px solid #1f6f78;
+}

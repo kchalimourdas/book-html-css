@@ -1,0 +1,22 @@
+/* (α) τα legend που είναι παιδιά ενός fieldset */
+fieldset > legend {
+  color: var(--main-color);
+  font-weight: bold;
+}
+
+/* (β) επιλογείς χαρακτηριστικού, σε ομάδα */
+input[type="email"],
+input[type="tel"] {
+  background-color: aliceblue;
+}
+
+/* (γ) η ψευδοκλάση :focus σε δύο είδη πεδίων */
+input:focus,
+textarea:focus {
+  border: 2px solid #e07a2f;
+}
+
+/* (δ) το label που ακολουθεί αμέσως ένα επιλεγμένο input */
+input:checked + label {
+  font-weight: bold;
+}

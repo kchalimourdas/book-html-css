@@ -1,0 +1,16 @@
+<form class="join-form" action="/join" method="POST">
+  <div class="field">
+    <label for="txtFirst">Όνομα:</label>
+    <input type="text" id="txtFirst" name="firstName" required>
+  </div>
+  <div class="field">
+    <label for="txtParentEmail">Email γονέα:</label>
+    <input type="email" id="txtParentEmail" name="parentEmail" required>
+  </div>
+  <div class="field">
+    <span class="question">Ποια βόλτα προτιμάς;</span>
+    <label class="choice"><input type="radio" name="rideLength" value="short" checked> Μικρή</label>
+    <label class="choice"><input type="radio" name="rideLength" value="long"> Μεγάλη</label>
+  </div>
+  <button type="submit">Εγγραφή</button>
+</form>

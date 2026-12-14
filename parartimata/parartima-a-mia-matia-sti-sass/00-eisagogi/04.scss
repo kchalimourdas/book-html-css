@@ -1,0 +1,2 @@
+.button { padding: 10px 20px; border-radius: 6px; }
+.button-danger { @extend .button; background-color: crimson; }

@@ -1,0 +1,10 @@
+<p id="today">Πάτα το κουμπί για να δεις τη σημερινή ημερομηνία.</p>
+<button type="button" onclick="showDate()">Τι μέρα είναι;</button>
+
+<script>
+  function showDate() {
+    const text = new Date().toLocaleDateString("el-GR");
+    document.getElementById("today").textContent = "Σήμερα είναι " + text;
+  }
+</script>
+<noscript>Για το κουμπί αυτό χρειάζεται JavaScript.</noscript>

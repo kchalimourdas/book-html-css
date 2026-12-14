@@ -1,0 +1,7 @@
+.hero {
+  min-height: 260px;
+  background-image: url("../images/bike.svg"), linear-gradient(135deg, #1f6f78, #0f4a50);
+  background-repeat: no-repeat, no-repeat;
+  background-position: right 24px bottom 24px, center;
+  background-size: 120px, cover;
+}

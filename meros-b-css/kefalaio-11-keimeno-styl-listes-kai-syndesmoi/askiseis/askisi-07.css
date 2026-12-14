@@ -1,0 +1,17 @@
+.menu a {
+  color: white;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  color: var(--accent);
+}
+
+.menu a:visited {
+  color: lightgray;
+}
+
+.card p {
+  line-height: 150%px;
+  font-weight: heavy;
+}

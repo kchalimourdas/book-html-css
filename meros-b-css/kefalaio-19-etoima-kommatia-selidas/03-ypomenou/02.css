@@ -1,0 +1,19 @@
+.has-submenu {
+  position: relative;
+}
+
+.submenu {
+  display: none;
+  position: absolute;
+  top: 100%;          /* ακριβώς κάτω από τον γονέα */
+  left: 0;
+  min-width: 160px;
+  z-index: 20;        /* πάνω από το περιεχόμενο της σελίδας */
+  background-color: #0f4a50;   /* σκούρο, για να φαίνονται οι λευκοί σύνδεσμοι */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.has-submenu:hover .submenu,
+.has-submenu:focus-within .submenu {   /* και όταν φτάνουμε με το Tab */
+  display: block;
+}

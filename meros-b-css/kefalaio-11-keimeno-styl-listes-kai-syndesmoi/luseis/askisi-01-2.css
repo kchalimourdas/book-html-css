@@ -1,0 +1,15 @@
+.genre {
+  color: gray;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.movie-title {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.plot {
+  line-height: 1.5;
+}

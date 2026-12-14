@@ -1,0 +1,16 @@
+body {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  grid-template-columns: 180px 1fr 220px;
+  grid-template-areas:
+    "head head  head"
+    "menu story notes"
+    "foot foot  foot";
+  min-height: 100vh;
+}
+
+header { grid-area: head; }
+nav    { grid-area: menu; }
+main   { grid-area: story; }
+aside  { grid-area: notes; }
+footer { grid-area: foot; }

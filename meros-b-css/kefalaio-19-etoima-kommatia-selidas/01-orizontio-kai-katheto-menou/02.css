@@ -1,0 +1,24 @@
+.side-menu ul {
+  list-style: none;
+  padding: 0;
+  width: 220px;
+}
+
+.side-menu a {
+  display: block;               /* ολόκληρη η γραμμή γίνεται «κλικάρισιμη» */
+  padding: 10px 15px;
+  border-left: 4px solid transparent;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.side-menu a:hover {
+  background-color: #eef5f5;
+  border-left-color: teal;
+}
+
+.side-menu a.active {
+  border-left-color: darkorange;
+  font-weight: bold;
+}

@@ -1,0 +1,9 @@
+.sunset {
+  background-image: linear-gradient(to top, #ff7e5f, #feb47b, #86a8e7);
+}
+
+.italy-flag {
+  /* τρεις καθαρές κάθετες λωρίδες */
+  background-image: linear-gradient(to right,
+    green 0% 33.3%, white 33.3% 66.6%, red 66.6% 100%);
+}

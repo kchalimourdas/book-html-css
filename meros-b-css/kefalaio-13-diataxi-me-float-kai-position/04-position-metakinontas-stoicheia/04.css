@@ -1,0 +1,19 @@
+.inbox {
+  position: relative;   /* γίνεται σημείο αναφοράς */
+  display: inline-block;
+  padding: 10px 20px;
+}
+
+.count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-color: crimson;
+  color: white;
+  text-align: center;
+  font-size: 0.8rem;
+  line-height: 22px;
+}

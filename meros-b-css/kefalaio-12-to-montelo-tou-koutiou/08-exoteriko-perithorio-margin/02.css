@@ -1,0 +1,4 @@
+.page {
+  max-width: 900px;
+  margin: 0 auto;  /* πάνω-κάτω 0, αριστερά-δεξιά auto: κέντρο */
+}

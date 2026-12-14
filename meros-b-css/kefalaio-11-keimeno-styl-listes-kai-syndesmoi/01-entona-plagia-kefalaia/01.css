@@ -1,0 +1,10 @@
+.badge {
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 0.75rem;
+}
+
+cite {
+  font-style: normal;   /* ο τίτλος δεν θα είναι πλάγιος */
+  color: teal;          /* θα ξεχωρίζει με το χρώμα */
+}

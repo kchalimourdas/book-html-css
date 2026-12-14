@@ -1,0 +1,24 @@
+/* Κινητό */
+.site-header {
+  display: flex;
+  flex-direction: column;      /* το μενού κάτω από τον τίτλο */
+  align-items: center;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+/* Laptop */
+@media (min-width: 769px) {
+  .site-header {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .container {
+    grid-template-columns: 3fr 1fr;   /* main και aside δίπλα δίπλα */
+  }
+}

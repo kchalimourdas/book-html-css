@@ -1,0 +1,24 @@
+.layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+main, aside {
+  container-type: inline-size;  /* τα παιδιά τους «ρωτούν» το πλάτος τους */
+}
+
+.route-card img {
+  width: 100%;
+}
+
+/* Μόνο όταν το δοχείο έχει πλάτος τουλάχιστον 450px */
+@container (min-width: 450px) {
+  .route-card {
+    display: flex;
+    gap: 16px;
+  }
+  .route-card img {
+    width: 180px;
+  }
+}

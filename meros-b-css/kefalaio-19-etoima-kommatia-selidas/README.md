@@ -1,0 +1,51 @@
+# Κεφάλαιο 19. Έτοιμα κομμάτια σελίδας
+
+19 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+
+Η σελίδα του κεφαλαίου, με τα παραδείγματα έτοιμα να ανοίξουν: [emfanise.gr/19](https://emfanise.gr/19)
+
+## 19.1 Οριζόντιο και κάθετο μενού
+
+- [01.html](01-orizontio-kai-katheto-menou/01.html) · HTML · `<nav class="side-menu">`
+- [02.css](01-orizontio-kai-katheto-menou/02.css) · CSS · `.side-menu ul {`
+
+## 19.2 Μενού hamburger
+
+- [01.html](02-menou-hamburger/01.html) · HTML · `<header class="site-header">`
+- [02.css](02-menou-hamburger/02.css) · CSS · `.site-header {`
+
+## 19.3 Υπομενού
+
+- [01.html](03-ypomenou/01.html) · HTML · `<li class="has-submenu">`
+- [02.css](03-ypomenou/02.css) · CSS · `.has-submenu {`
+
+## 19.4 Κεφαλίδα και υποσέλιδο
+
+- [01.css](04-kefalida-kai-yposelido/01.css) · CSS · `body {`
+- [02.html](04-kefalida-kai-yposelido/02.html) · HTML · `<body>`
+
+## 19.5 Όμορφοι πίνακες
+
+- [01.css](05-omorfoi-pinakes/01.css) · CSS · `table {`
+
+## 19.6 Όμορφες φόρμες
+
+- [01.html](06-omorfes-formes/01.html) · HTML · `<form class="join-form" action="/join" method="POST">`
+- [02.css](06-omorfes-formes/02.css) · CSS · `.join-form {`
+
+## 19.7 Ενότητες που ανοίγουν και κλείνουν
+
+- [01.html](07-enotites-pou-anoigoun-kai-kleinoun/01.html) · HTML · `<details class="faq">`
+- [02.css](07-enotites-pou-anoigoun-kai-kleinoun/02.css) · CSS · `.faq {`
+
+## Ασκήσεις
+
+- [askisi-06-1.html](askiseis/askisi-06-1.html) · HTML · `<header class="site-header">`
+- [askisi-06-2.css](askiseis/askisi-06-2.css) · CSS · `.menu-toggle {`
+
+## Λύσεις (από το Παράρτημα Γ)
+
+- [askisi-01.html](luseis/askisi-01.html) · HTML · `<nav class="side-menu">`
+- [askisi-03.css](luseis/askisi-03.css) · CSS · `table {`
+- [askisi-05-1.html](luseis/askisi-05-1.html) · HTML · `<nav class="breadcrumb">`
+- [askisi-05-2.css](luseis/askisi-05-2.css) · CSS · `.breadcrumb ol {`

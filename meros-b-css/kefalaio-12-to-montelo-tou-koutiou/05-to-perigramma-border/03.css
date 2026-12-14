@@ -1,0 +1,4 @@
+.quote {
+  border-left: 6px solid teal;    /* μόνο μια χοντρή γραμμή αριστερά */
+  padding-left: 12px;
+}

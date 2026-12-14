@@ -1,0 +1,10 @@
+body {
+  min-height: 100vh;       /* η σελίδα πιάνει τουλάχιστον όλη την οθόνη */
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+main {
+  flex: 1;                 /* το main παίρνει όλο τον χώρο που περισσεύει */
+}

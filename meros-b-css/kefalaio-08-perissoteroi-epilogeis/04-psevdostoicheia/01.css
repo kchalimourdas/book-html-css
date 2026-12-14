@@ -1,0 +1,8 @@
+.story::first-letter {
+  font-size: 3em;
+  color: teal;
+}
+
+.distance::after {
+  content: " km";
+}

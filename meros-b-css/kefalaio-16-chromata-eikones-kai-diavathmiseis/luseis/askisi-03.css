@@ -1,0 +1,3 @@
+:root { --link: #1f6f78; }
+.dark { --link: #7fd1d9; }   /* πιο ανοιχτό, για σκούρο φόντο */
+a     { color: var(--link); }

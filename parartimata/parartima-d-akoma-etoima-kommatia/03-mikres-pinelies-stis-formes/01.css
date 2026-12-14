@@ -1,0 +1,21 @@
+form {
+  accent-color: #e07a2f;
+}
+
+input,
+textarea {
+  caret-color: #e07a2f;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}

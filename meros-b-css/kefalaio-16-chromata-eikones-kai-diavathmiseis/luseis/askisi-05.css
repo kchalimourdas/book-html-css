@@ -1,0 +1,11 @@
+.my-day {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background-image: conic-gradient(
+    slateblue 0% 33.3%,     /* ύπνος */
+    teal 33.3% 62.5%,       /* σχολείο */
+    darkorange 62.5% 75%,   /* διάβασμα */
+    gold 75% 100%           /* ελεύθερος χρόνος */
+  );
+}

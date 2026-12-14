@@ -1,0 +1,54 @@
+.join-form {
+  max-width: 480px;
+  display: grid;
+  gap: 16px;                   /* απόσταση ανάμεσα στα πεδία */
+}
+
+.field label,
+.field .question {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.field .choice {
+  display: inline-block;       /* οι επιλογές μένουν η μία δίπλα στην άλλη */
+  font-weight: normal;
+  margin-right: 16px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+textarea,
+select {
+  width: 100%;
+  padding: 10px;
+  font: inherit;               /* τα πεδία δεν κληρονομούν τη γραμματοσειρά από μόνα τους */
+  border: 1px solid #c8d6d6;
+  border-radius: 8px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #1f6f78;
+  box-shadow: 0 0 0 3px rgba(31, 111, 120, 0.25);
+}
+
+input:user-invalid {
+  border-color: crimson;       /* κόκκινο περίγραμμα σε λάθος τιμή */
+}
+
+button[type="submit"] {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #e07a2f;
+  color: white;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}

@@ -1,0 +1,10 @@
+.survey-chart {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background-image: conic-gradient(
+    teal 0% 45%,          /* με τα πόδια */
+    darkorange 45% 70%,   /* με ποδήλατο */
+    gray 70% 100%         /* με λεωφορείο ή αυτοκίνητο */
+  );
+}

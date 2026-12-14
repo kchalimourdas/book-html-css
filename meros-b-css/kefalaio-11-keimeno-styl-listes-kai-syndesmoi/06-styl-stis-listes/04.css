@@ -1,0 +1,9 @@
+@counter-style weather {
+  system: cyclic;
+  symbols: "☀️" "⛅" "🌧️";
+  suffix: " ";
+}
+
+ul.forecast {
+  list-style: weather;
+}

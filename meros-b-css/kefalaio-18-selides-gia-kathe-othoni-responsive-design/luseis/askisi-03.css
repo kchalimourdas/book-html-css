@@ -1,0 +1,9 @@
+.ads {
+  display: none;               /* στο κινητό δεν φαίνεται */
+}
+
+@media (min-width: 769px) {
+  .ads {
+    display: block;
+  }
+}

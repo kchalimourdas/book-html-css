@@ -1,0 +1,14 @@
+.hero {
+  height: 300px;
+  display: grid;
+  place-items: center;
+  background-color: #0f4a50;
+  color: white;
+}
+
+.badge {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}

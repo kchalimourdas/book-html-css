@@ -1,0 +1,15 @@
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 350px;
+  padding: 20px;
+  color: white;
+  text-align: center;
+  background-color: #0f4a50;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.15)),
+    url("../images/ride.jpg");
+  background-size: cover;
+  background-position: center bottom;
+}

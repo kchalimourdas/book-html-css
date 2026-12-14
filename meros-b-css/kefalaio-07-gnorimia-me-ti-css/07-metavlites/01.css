@@ -1,0 +1,14 @@
+:root {
+  --team-color: teal;
+  --gap: 12px;
+}
+
+header {
+  background-color: var(--team-color);
+  padding: var(--gap);
+}
+
+h2 {
+  color: var(--team-color);
+  margin-bottom: var(--gap);
+}

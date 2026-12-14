@@ -1,0 +1,13 @@
+.card {
+  border-radius: 12px;
+}
+
+.member-photo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;          /* τέλειος κύκλος */
+}
+
+.speech-bubble {
+  border-radius: 20px 20px 20px 0;   /* όλες καμπύλες εκτός από κάτω-αριστερά */
+}

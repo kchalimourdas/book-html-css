@@ -1,0 +1,17 @@
+.card {
+  transition: transform 0.3s;
+}
+
+.card :hover {
+  transform: translateY(-6px);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+}
+
+.level.easy {
+  background-color: seagreen;
+  color: white;
+}

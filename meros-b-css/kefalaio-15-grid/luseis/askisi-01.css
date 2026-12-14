@@ -1,0 +1,8 @@
+body {
+  grid-template-areas:
+    "head head  head"
+    "menu story story"
+    "menu notes notes"
+    "foot foot  foot";
+  grid-template-rows: auto 1fr auto auto;
+}

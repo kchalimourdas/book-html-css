@@ -1,0 +1,13 @@
+.photo {
+  position: static;
+}
+
+.photo .sticker {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
+
+.site-header {
+  position: sticky;
+}

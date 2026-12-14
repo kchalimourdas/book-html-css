@@ -1,0 +1,9 @@
+@mixin badge($color) {
+  padding: 3px 10px;
+  border-radius: 12px;
+  color: white;
+  background-color: $color;
+}
+
+.easy { @include badge(seagreen); }
+.hard { @include badge(crimson); }

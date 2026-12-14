@@ -1,0 +1,9 @@
+/* οι κάρτες που έχουν φωτογραφία */
+.card:has(img) {
+  border: 2px solid teal;
+}
+
+/* το fieldset μέσα στο οποίο έχει επιλεγεί κάτι */
+fieldset:has(input:checked) {
+  background-color: honeydew;
+}

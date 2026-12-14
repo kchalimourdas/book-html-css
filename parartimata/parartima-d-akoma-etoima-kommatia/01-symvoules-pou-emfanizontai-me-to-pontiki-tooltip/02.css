@@ -1,0 +1,38 @@
+.tip {
+  position: relative;
+  border-bottom: 2px dotted #1f6f78;
+  cursor: help;
+}
+
+.tip-text {
+  position: absolute;
+  bottom: 130%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 220px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background-color: #0f4a50;
+  color: white;
+  font-size: 0.85rem;
+  text-align: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s;
+}
+
+.tip-text::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -6px;
+  border: 6px solid transparent;
+  border-top-color: #0f4a50;
+}
+
+.tip:hover .tip-text,
+.tip:focus .tip-text {
+  opacity: 1;
+  visibility: visible;
+}

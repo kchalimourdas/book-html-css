@@ -1,0 +1,7 @@
+$team-color: #1f6f78;
+$round: 12px;
+
+.card {
+  border-top: 4px solid $team-color;
+  border-radius: $round;
+}

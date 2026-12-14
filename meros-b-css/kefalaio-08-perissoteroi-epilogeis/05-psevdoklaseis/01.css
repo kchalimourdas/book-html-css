@@ -1,0 +1,11 @@
+button:hover {
+  background-color: gold;
+}
+
+input:focus {
+  border: 2px solid teal;
+}
+
+input:invalid {
+  background-color: mistyrose;
+}

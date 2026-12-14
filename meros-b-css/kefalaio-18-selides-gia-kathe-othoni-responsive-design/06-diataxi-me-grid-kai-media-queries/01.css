@@ -1,0 +1,40 @@
+/* Κινητό: όλα σε μία στήλη */
+.band-page {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "cover"
+    "songs"
+    "members"
+    "concerts";
+}
+
+.cover    { grid-area: cover; }
+.songs    { grid-area: songs; }
+.members  { grid-area: members; }
+.concerts { grid-area: concerts; }
+
+/* Tablet: τα μέλη και οι συναυλίες δίπλα δίπλα */
+@media (min-width: 600px) {
+  .band-page {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "cover   cover"
+      "songs   songs"
+      "members concerts";
+  }
+}
+
+/* Laptop: τα τραγούδια αριστερά, όλα τα άλλα σε στήλη δεξιά */
+@media (min-width: 1000px) {
+  .band-page {
+    grid-template-columns: 2fr 1fr;
+    grid-template-areas:
+      "cover cover"
+      "songs members"
+      "songs concerts";
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+}

@@ -1,0 +1,14 @@
+:root {
+  --bg: #ffffff;
+  --text: #222222;
+}
+
+.dark {
+  --bg: #121212;
+  --text: #e8e8e8;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+}

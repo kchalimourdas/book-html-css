@@ -1,0 +1,9 @@
+input[type="email"],
+input[type="tel"] {
+  background-color: aliceblue;
+}
+
+a[href$=".pdf"]::after {
+  content: " (PDF)";
+  font-size: 0.8em;
+}

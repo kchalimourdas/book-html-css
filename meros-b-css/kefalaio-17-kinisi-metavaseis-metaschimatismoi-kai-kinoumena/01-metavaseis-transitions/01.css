@@ -1,0 +1,9 @@
+.like-button {
+  background-color: lightgray;
+  transition-property: background-color;
+  transition-duration: 0.4s;
+}
+
+.like-button:hover {
+  background-color: hotpink;
+}

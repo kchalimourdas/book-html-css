@@ -1,0 +1,7 @@
+body {
+  color: #c8c8c8;
+  background-color: white;
+}
+a:focus {
+  outline: none;
+}

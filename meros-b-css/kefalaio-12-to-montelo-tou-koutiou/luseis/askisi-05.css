@@ -1,0 +1,9 @@
+.box {
+  height: 60px;
+  margin-bottom: 10px;
+  background-color: #1f6f78;
+}
+
+.box.middle {
+  opacity: 0.3; /* δοκίμασε και display: none; ή visibility: hidden; */
+}

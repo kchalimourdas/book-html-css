@@ -1,0 +1,15 @@
+.site-header {
+  background-color: $team-color;
+
+  .logo {
+    color: white;
+  }
+
+  a {
+    color: white;
+
+    &:hover {
+      color: orange;
+    }
+  }
+}

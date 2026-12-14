@@ -1,0 +1,11 @@
+.old-photos img {
+  filter: sepia(80%) blur(1px);
+}
+
+.team-member img {
+  filter: brightness(70%);
+}
+
+.team-member:hover img {
+  filter: brightness(100%);
+}

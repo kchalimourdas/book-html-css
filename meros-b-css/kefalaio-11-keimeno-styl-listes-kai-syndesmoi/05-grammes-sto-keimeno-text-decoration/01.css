@@ -1,0 +1,8 @@
+.done {
+  text-decoration: line-through gray 2px;
+  color: gray;
+}
+
+.spelling-error {
+  text-decoration: underline wavy red;
+}

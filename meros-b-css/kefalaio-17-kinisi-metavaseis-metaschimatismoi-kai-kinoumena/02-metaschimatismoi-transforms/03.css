@@ -1,0 +1,10 @@
+.polaroid {
+  position: relative;      /* για να δουλέψει το z-index (Κεφάλαιο 13) */
+  transform: rotate(-4deg);
+  transition: transform 0.3s;
+}
+
+.polaroid:hover {
+  transform: rotate(0deg) scale(1.15);
+  z-index: 10;
+}

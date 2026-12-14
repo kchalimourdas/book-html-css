@@ -1,0 +1,10 @@
+.shelf {
+  display: flex;
+  border-bottom: 6px solid saddlebrown;
+}
+
+.book {
+  padding: 30px 10px;
+  border: 2px solid navy;
+  background-color: lightsteelblue;
+}

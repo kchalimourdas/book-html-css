@@ -1,0 +1,7 @@
+.hero {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.15)),
+    url("../images/ride.jpg");
+  background-size: cover;
+  color: white;
+}

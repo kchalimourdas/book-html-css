@@ -1,0 +1,10 @@
+.poem {
+  text-align: center;
+  line-height: 1.8;
+  font-style: italic;
+}
+
+.logo {
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}

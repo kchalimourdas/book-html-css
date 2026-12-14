@@ -1,0 +1,17 @@
+.playground {
+  display: flex;
+  height: 300px;
+  border: 2px solid gray;
+  justify-content: flex-start;     /* δοκίμασε: flex-end, center, space-between, space-around, space-evenly */
+  align-items: stretch;            /* δοκίμασε: flex-start, flex-end, center, baseline */
+}
+
+.playground div {
+  width: 60px;
+  color: white;
+}
+
+.b1 { background-color: teal; }
+.b2 { background-color: darkorange; }
+.b3 { background-color: crimson; }
+.b4 { background-color: slateblue; }
