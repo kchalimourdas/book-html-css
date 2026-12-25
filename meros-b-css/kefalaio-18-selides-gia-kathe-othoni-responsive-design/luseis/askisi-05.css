@@ -4,19 +4,12 @@
   flex-direction: column;      /* το μενού κάτω από τον τίτλο */
   align-items: center;
 }
-nav ul {
-  flex-wrap: wrap;  /* αν δεν χωράει, αλλάζει γραμμή */
-  justify-content: center;
-}
+nav ul { flex-wrap: wrap; justify-content: center; }  /* αν δεν χωράει, αλλάζει γραμμή */
 
 .page {
   display: grid;
   grid-template-columns: 1fr;
-  grid-template-areas:
-    "head"
-    "main"
-    "side"
-    "foot";
+  grid-template-areas: "head" "main" "side" "foot";
   gap: 24px;
 }
 
