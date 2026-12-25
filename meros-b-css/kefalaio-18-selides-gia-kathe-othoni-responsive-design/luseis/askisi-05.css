@@ -4,7 +4,7 @@
   flex-direction: column;      /* το μενού κάτω από τον τίτλο */
   align-items: center;
 }
-nav ul { flex-wrap: wrap; justify-content: center; }  /* αν δεν χωράει, αλλάζει γραμμή */
+nav ul { flex-wrap: wrap; justify-content: center; }  /* αλλάζει γραμμή */
 
 .page {
   display: grid;
