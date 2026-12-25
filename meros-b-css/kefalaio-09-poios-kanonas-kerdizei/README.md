@@ -1,6 +1,6 @@
 # Κεφάλαιο 9. Ποιος κανόνας κερδίζει;
 
-12 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+13 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/9](https://kchalimourdas.github.io/book-html-css/9/)
 
@@ -21,12 +21,13 @@
 
 ## Ασκήσεις
 
+- [askisi-01.css](askiseis/askisi-01.css) · CSS · `.note { color: teal; }`
 - [askisi-02-1.html](askiseis/askisi-02-1.html) · HTML · `<button type="button" id="join" class="btn primary">Γίνε μέλος</button…`
 - [askisi-02-2.css](askiseis/askisi-02-2.css) · CSS · `.btn.primary { background-color: teal; }`
-- [askisi-04.css](askiseis/askisi-04.css) · CSS · `#menu a {`
-- [askisi-05.css](askiseis/askisi-05.css) · CSS · `#next-ride { color: darkgreen; }`
-- [askisi-06.css](askiseis/askisi-06.css) · CSS · `.note { color: teal; }`
+- [askisi-05.css](askiseis/askisi-05.css) · CSS · `#menu a {`
+- [askisi-06.css](askiseis/askisi-06.css) · CSS · `#next-ride { color: darkgreen; }`
 
 ## Λύσεις (από το Παράρτημα Γ)
 
-- [askisi-05.css](luseis/askisi-05.css) · CSS · `#next-ride.notice { color: crimson; font-weight: bold; } /* (1, 1, 0) …`
+- [askisi-05.css](luseis/askisi-05.css) · CSS · `#menu a {`
+- [askisi-06.css](luseis/askisi-06.css) · CSS · `#next-ride.notice { color: crimson; font-weight: bold; } /* (1, 1, 0) …`

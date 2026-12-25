@@ -1,11 +1,6 @@
-h1 {
-  color: teal;
-}
-
-p {
-  color: dimgray;
-}
-
-.important {
-  font-weight: bold;
+h2 {
+  font-size: 28px;
+  color: tomato;
+  text-align: center;
+  margin-bottom: 12px;
 }

@@ -1,6 +1,6 @@
 # Κεφάλαιο 4. Πίνακες
 
-10 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+11 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/4](https://kchalimourdas.github.io/book-html-css/4/)
 
@@ -23,11 +23,12 @@
 
 ## Ασκήσεις
 
-- [askisi-05.html](askiseis/askisi-05.html) · HTML · `<table>`
+- [askisi-06.html](askiseis/askisi-06.html) · HTML · `<table>`
 
 ## Λύσεις (από το Παράρτημα Γ)
 
-- [askisi-01.html](luseis/askisi-01.html) · HTML · `<table>`
+- [askisi-01.html](luseis/askisi-01.html) · HTML · `<!-- στο tbody, μετά τη γραμμή της Δανάης -->`
 - [askisi-03.html](luseis/askisi-03.html) · HTML · `<table>`
+- [askisi-04.html](luseis/askisi-04.html) · HTML · `<table>`
 - [askisi-05.html](luseis/askisi-05.html) · HTML · `<table>`
-- [askisi-07.html](luseis/askisi-07.html) · HTML · `<table border="1">`
+- [askisi-07.html](luseis/askisi-07.html) · HTML · `<tr>`

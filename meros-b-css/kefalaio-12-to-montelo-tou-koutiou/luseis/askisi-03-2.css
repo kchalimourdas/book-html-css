@@ -1,16 +1,13 @@
-.speech-bubble {
-  max-width: 60%;
-  margin-bottom: 10px;
-  padding: 10px 15px;
-  border-radius: 20px 20px 20px 0;
+.concert-ticket {
+  width: 350px;
+  margin: 40px auto;               /* κεντράρισμα */
+  padding: 20px;
+  border: 3px dashed darkorange;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
 }
 
-.left {
-  background-color: lightgray;
-}
-
-.right {
-  margin-left: auto;               /* σπρώχνεται στα δεξιά */
-  background-color: lightgreen;
-  border-radius: 20px 20px 0 20px;
+.price {
+  font-weight: bold;
 }

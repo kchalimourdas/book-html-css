@@ -1,3 +1,0 @@
-.magazine { display: flex; gap: 15px; }
-.categories, .popular { flex: 1; }   /* 1 μερίδιο η καθεμιά */
-.article { flex: 3; }                /* 3 μερίδια: σύνολο 5 */

@@ -63,11 +63,11 @@
 
 ## Ασκήσεις
 
-- [askisi-06.css](askiseis/askisi-06.css) · CSS · `.card {`
+- [askisi-05.css](askiseis/askisi-05.css) · CSS · `.card {`
 
 ## Λύσεις (από το Παράρτημα Γ)
 
-- [askisi-03-1.html](luseis/askisi-03-1.html) · HTML · `<div class="speech-bubble left">Πάμε βόλτα το Σάββατο;</div>`
-- [askisi-03-2.css](luseis/askisi-03-2.css) · CSS · `.speech-bubble {`
+- [askisi-03-1.html](luseis/askisi-03-1.html) · HTML · `<div class="concert-ticket">`
+- [askisi-03-2.css](luseis/askisi-03-2.css) · CSS · `.concert-ticket {`
 - [askisi-04.css](luseis/askisi-04.css) · CSS · `* {`
-- [askisi-05.css](luseis/askisi-05.css) · CSS · `.box {`
+- [askisi-05.css](luseis/askisi-05.css) · CSS · `.card {`

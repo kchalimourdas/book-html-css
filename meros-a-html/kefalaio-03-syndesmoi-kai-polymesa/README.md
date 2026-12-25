@@ -46,7 +46,7 @@
 
 ## Λύσεις (από το Παράρτημα Γ)
 
-- [askisi-01.html](luseis/askisi-01.html) · HTML · `<header>`
-- [askisi-03.html](luseis/askisi-03.html) · HTML · `<h1>Τα αγαπημένα μου βιβλία</h1>`
-- [askisi-05.html](luseis/askisi-05.html) · HTML · `<h1>Οι διαδρομές μας</h1>`
+- [askisi-01.html](luseis/askisi-01.html) · HTML · `<h1>Φωτογραφίες από τις βόλτες</h1>`
+- [askisi-03.html](luseis/askisi-03.html) · HTML · `<header>`
+- [askisi-05.html](luseis/askisi-05.html) · HTML · `<h1>Τα αγαπημένα μου βιβλία</h1>`
 - [askisi-07.html](luseis/askisi-07.html) · HTML · `<h1>Οι φωτογραφίες μας</h1>`

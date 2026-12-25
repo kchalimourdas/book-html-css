@@ -1,9 +1,15 @@
-.ads {
-  display: none;               /* στο κινητό δεν φαίνεται */
+.planets {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (min-width: 481px) {
+  .planets { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (min-width: 769px) {
-  .ads {
-    display: block;
-  }
+  .planets { grid-template-columns: repeat(4, 1fr); }
 }

@@ -1,1 +1,10 @@
-#next-ride.notice { color: crimson; font-weight: bold; } /* (1, 1, 0) */
+#menu a {
+  background-color: teal;
+  padding: 8px 16px;
+  border-radius: 6px;
+}
+
+#menu .join {
+  background-color: orange;
+  color: white;
+}

@@ -34,12 +34,12 @@
 
 ## Ασκήσεις
 
-- [askisi-06.css](askiseis/askisi-06.css) · CSS · `.card:hover {`
+- [askisi-04.css](askiseis/askisi-04.css) · CSS · `.card:hover {`
 
 ## Λύσεις (από το Παράρτημα Γ)
 
-- [askisi-01.css](luseis/askisi-01.css) · CSS · `.like {`
-- [askisi-03-1.html](luseis/askisi-03-1.html) · HTML · `<div class="deck">`
-- [askisi-03-2.css](luseis/askisi-03-2.css) · CSS · `.deck {`
-- [askisi-05.css](luseis/askisi-05.css) · CSS · `/* Οι κάρτες σηκώνονται στο hover */`
-- [askisi-07.css](luseis/askisi-07.css) · CSS · `.zoom {`
+- [askisi-01.css](luseis/askisi-01.css) · CSS · `nav a {`
+- [askisi-03.css](luseis/askisi-03.css) · CSS · `.like {`
+- [askisi-05-1.html](luseis/askisi-05-1.html) · HTML · `<div class="deck">`
+- [askisi-05-2.css](luseis/askisi-05-2.css) · CSS · `.deck {`
+- [askisi-07.css](luseis/askisi-07.css) · CSS · `/* Οι κάρτες σηκώνονται στο hover */`

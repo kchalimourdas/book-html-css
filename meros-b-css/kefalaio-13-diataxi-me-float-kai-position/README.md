@@ -1,6 +1,6 @@
 # Κεφάλαιο 13. Διάταξη με float και position
 
-19 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+18 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/13](https://kchalimourdas.github.io/book-html-css/13/)
 
@@ -27,13 +27,12 @@
 
 ## Ασκήσεις
 
-- [askisi-05.css](askiseis/askisi-05.css) · CSS · `.photo {`
+- [askisi-06.css](askiseis/askisi-06.css) · CSS · `.photo {`
 
 ## Λύσεις (από το Παράρτημα Γ)
 
 - [askisi-01-1.html](luseis/askisi-01-1.html) · HTML · `<article>`
 - [askisi-01-2.css](luseis/askisi-01-2.css) · CSS · `.float-right {`
-- [askisi-03-1.html](luseis/askisi-03-1.html) · HTML · `<div class="photo-box">`
-- [askisi-03-2.css](luseis/askisi-03-2.css) · CSS · `.photo-box {`
-- [askisi-04.css](luseis/askisi-04.css) · CSS · `.to-top {`
-- [askisi-05.css](luseis/askisi-05.css) · CSS · `.photo {`
+- [askisi-03-1.html](luseis/askisi-03-1.html) · HTML · `<section>`
+- [askisi-03-2.css](luseis/askisi-03-2.css) · CSS · `h2 {`
+- [askisi-05.css](luseis/askisi-05.css) · CSS · `.to-top {`

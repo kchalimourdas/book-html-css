@@ -66,11 +66,11 @@ _Οι οθόνες των εφαρμογών αλλάζουν συχνά. Τελ
 
 ## Ασκήσεις
 
-- [askisi-07.html](askiseis/askisi-07.html) · HTML · `<h1>Οι διαδρομές μας</h1>`
+- [askisi-06.html](askiseis/askisi-06.html) · HTML · `<h1>Οι διαδρομές μας</h1>`
 
 ## Λύσεις (από το Παράρτημα Γ)
 
 - [askisi-01.html](luseis/askisi-01.html) · HTML · `<h2>Σημείο συνάντησης</h2>`
-- [askisi-03.html](luseis/askisi-03.html) · HTML · `<svg width="400" height="240">`
+- [askisi-03.html](luseis/askisi-03.html) · HTML · `<svg width="200" height="260">`
 - [askisi-05.html](luseis/askisi-05.html) · HTML · `<button type="button" popovertarget="pack">Τι να πάρω μαζί μου;</butto…`
-- [askisi-07.html](luseis/askisi-07.html) · HTML · `<h1>Οι διαδρομές μας</h1>`
+- [askisi-07.html](luseis/askisi-07.html) · HTML · `<h2 id="greeting">Έτοιμοι;</h2>`

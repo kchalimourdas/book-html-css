@@ -1,14 +1,19 @@
-body {
+.mosaic {
   display: grid;
-  grid-template-columns: 180px 1fr 220px;
-  grid-template-areas:
-    "head head  head"
-    "menu story notes"
-    "foot foot  foot";
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 100px;
+  gap: 8px;
 }
 
-header { grid-area: head; }
-nav    { grid-area: menu; }
-main   { grid-area: story; }
-aside  { grid-area: notes; }
-footer { grid-area: foot; }
+.mosaic div {
+  background-color: lightsteelblue;
+}
+
+.mosaic div:first-child {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.mosaic div:nth-child(5n) {
+  grid-column: span 2;
+}

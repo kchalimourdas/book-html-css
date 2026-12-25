@@ -1,12 +1,2 @@
-:root {
-  --main-color: #1f6f78;
-  --text-color: #2b2b2b;
-}
-
-body {
-  color: var(--text-color);
-}
-
-.logo {
-  color: var(--main-color);
-}
+.red-fruit { color: red; }
+#favorite  { background-color: yellow; }

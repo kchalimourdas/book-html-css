@@ -1,7 +1,3 @@
-tbody tr:nth-child(odd) {
-  background-color: lightgreen;
-}
-
-tbody tr:nth-child(even) {
-  background-color: white;
+nav li:not(:last-child) a {
+  color: darkorange;
 }

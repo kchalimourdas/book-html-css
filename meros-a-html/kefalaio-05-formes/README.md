@@ -1,6 +1,6 @@
 # Κεφάλαιο 5. Φόρμες
 
-20 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+21 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/5](https://kchalimourdas.github.io/book-html-css/5/)
 
@@ -62,6 +62,7 @@
 
 ## Λύσεις (από το Παράρτημα Γ)
 
-- [askisi-01.html](luseis/askisi-01.html) · HTML · `<form action="/tickets" method="POST">`
-- [askisi-02.html](luseis/askisi-02.html) · HTML · `<form action="/join" method="POST">`
+- [askisi-01.html](luseis/askisi-01.html) · HTML · `<form action="/news" method="POST">`
+- [askisi-03.html](luseis/askisi-03.html) · HTML · `<form action="/tickets" method="POST">`
 - [askisi-05.html](luseis/askisi-05.html) · HTML · `<form action="/vote" method="post">`
+- [askisi-06.html](luseis/askisi-06.html) · HTML · `<form action="/join" method="POST">`

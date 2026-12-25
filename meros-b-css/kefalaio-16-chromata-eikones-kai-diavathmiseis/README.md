@@ -49,13 +49,13 @@
 
 ## Ασκήσεις
 
-- [askisi-09.css](askiseis/askisi-09.css) · CSS · `.hero {`
+- [askisi-08.css](askiseis/askisi-08.css) · CSS · `.hero {`
 
 ## Λύσεις (από το Παράρτημα Γ)
 
-- [askisi-03.css](luseis/askisi-03.css) · CSS · `:root { --link: #1f6f78; }`
-- [askisi-05.css](luseis/askisi-05.css) · CSS · `.my-day {`
+- [askisi-03.css](luseis/askisi-03.css) · CSS · `:root {`
+- [askisi-05.css](luseis/askisi-05.css) · CSS · `.france {`
 - [askisi-06-1.html](luseis/askisi-06-1.html) · HTML · `<section class="hero">`
 - [askisi-06-2.css](luseis/askisi-06-2.css) · CSS · `.hero {`
 - [askisi-07.css](luseis/askisi-07.css) · CSS · `.members {`
-- [askisi-09.css](luseis/askisi-09.css) · CSS · `.hero {`
+- [askisi-09.css](luseis/askisi-09.css) · CSS · `.my-day {`

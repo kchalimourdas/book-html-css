@@ -63,7 +63,7 @@
 
 ## Ασκήσεις
 
-- [askisi-07.css](askiseis/askisi-07.css) · CSS · `.menu a {`
+- [askisi-06.css](askiseis/askisi-06.css) · CSS · `.menu a {`
 
 ## Λύσεις (από το Παράρτημα Γ)
 
@@ -71,4 +71,4 @@
 - [askisi-01-2.css](luseis/askisi-01-2.css) · CSS · `.genre {`
 - [askisi-03.css](luseis/askisi-03.css) · CSS · `:root {`
 - [askisi-05.css](luseis/askisi-05.css) · CSS · `.card {`
-- [askisi-07.css](luseis/askisi-07.css) · CSS · `.menu a {`
+- [askisi-07.css](luseis/askisi-07.css) · CSS · `.quiz {`

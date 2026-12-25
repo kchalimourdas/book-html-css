@@ -1,6 +1,6 @@
 # Κεφάλαιο 14. Flexbox
 
-20 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+21 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/14](https://kchalimourdas.github.io/book-html-css/14/)
 
@@ -40,7 +40,8 @@
 
 - [askisi-01-1.html](luseis/askisi-01-1.html) · HTML · `<div class="playground">`
 - [askisi-01-2.css](luseis/askisi-01-2.css) · CSS · `.playground {`
-- [askisi-03.css](luseis/askisi-03.css) · CSS · `.magazine { display: flex; gap: 15px; }`
+- [askisi-03-1.html](luseis/askisi-03-1.html) · HTML · `<div class="contact">`
+- [askisi-03-2.css](luseis/askisi-03-2.css) · CSS · `.contact {`
 - [askisi-05.css](luseis/askisi-05.css) · CSS · `.container {`
-- [askisi-07-1.html](luseis/askisi-07-1.html) · HTML · `<div class="buttons">`
-- [askisi-07-2.css](luseis/askisi-07-2.css) · CSS · `.buttons {`
+- [askisi-07-1.html](luseis/askisi-07-1.html) · HTML · `<div class="chart">`
+- [askisi-07-2.css](luseis/askisi-07-2.css) · CSS · `.chart {`

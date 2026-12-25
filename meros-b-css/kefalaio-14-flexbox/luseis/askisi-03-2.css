@@ -1,0 +1,16 @@
+.contact {
+  display: flex;                   /* 1ο container: φωτογραφία δίπλα στο κείμενο */
+  align-items: center;             /* κάθετο κεντράρισμα */
+  gap: 15px;
+}
+
+.contact img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+}
+
+.contact-info {
+  display: flex;                   /* 2ο container: email κάτω από το όνομα */
+  flex-direction: column;
+}

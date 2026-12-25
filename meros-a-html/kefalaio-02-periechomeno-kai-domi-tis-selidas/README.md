@@ -1,6 +1,6 @@
 # Κεφάλαιο 2. Περιεχόμενο και δομή της σελίδας
 
-25 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+24 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/2](https://kchalimourdas.github.io/book-html-css/2/)
 
@@ -47,14 +47,13 @@
 
 ## Ασκήσεις
 
-- [askisi-08.html](askiseis/askisi-08.html) · HTML · `<!DOCTYPE html>`
+- [askisi-07.html](askiseis/askisi-07.html) · HTML · `<!DOCTYPE html>`
 
 ## Λύσεις (από το Παράρτημα Γ)
 
 - [askisi-01.html](luseis/askisi-01.html) · HTML · `<h2>Τα αγαπημένα μου τραγούδια</h2>`
 - [askisi-03.html](luseis/askisi-03.html) · HTML · `<h2>Λεξικό Φυσικής</h2>`
-- [askisi-04-1.html](luseis/askisi-04-1.html) · HTML · `<!DOCTYPE html>`
-- [askisi-04-2.html](luseis/askisi-04-2.html) · HTML · `<h1>Οι διαδρομές μας</h1>`
-- [askisi-05.html](luseis/askisi-05.html) · HTML · `<details>`
-- [askisi-06.html](luseis/askisi-06.html) · HTML · `<head>`
-- [askisi-07.html](luseis/askisi-07.html) · HTML · `<p>Για αντιγραφή πάτα <kbd>Ctrl</kbd> + <kbd>C</kbd> και για επικόλλησ…`
+- [askisi-05.html](luseis/askisi-05.html) · HTML · `<head>`
+- [askisi-07.html](luseis/askisi-07.html) · HTML · `<!DOCTYPE html>`
+- [askisi-08-1.html](luseis/askisi-08-1.html) · HTML · `<!DOCTYPE html>`
+- [askisi-08-2.html](luseis/askisi-08-2.html) · HTML · `<h1>Οι διαδρομές μας</h1>`

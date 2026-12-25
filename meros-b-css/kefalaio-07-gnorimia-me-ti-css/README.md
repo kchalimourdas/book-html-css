@@ -1,6 +1,6 @@
 # Κεφάλαιο 7. Γνωριμία με τη CSS
 
-22 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+24 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/7](https://kchalimourdas.github.io/book-html-css/7/)
 
@@ -24,9 +24,9 @@
 - [05.html](04-oi-vasikoi-epilogeis/05.html) · HTML · `<p id="msg" class="alert" style="color: purple;">Ποιο χρώμα θα πάρω;</…`
 - [06.css](04-oi-vasikoi-epilogeis/06.css) · CSS · `*      { color: gray; }`
 
-## 7.5 Κληρονόμηση
+## 7.5 Κληρονομικότητα
 
-- [01.css](05-klironomisi/01.css) · CSS · `body {`
+- [01.css](05-klironomikotita/01.css) · CSS · `body {`
 
 ## 7.6 Το στυλ του browser και το reset
 
@@ -45,10 +45,12 @@
 
 ## Ασκήσεις
 
-- [askisi-04.css](askiseis/askisi-04.css) · CSS · `h2 {`
+- [askisi-05.css](askiseis/askisi-05.css) · CSS · `h2 {`
 
 ## Λύσεις (από το Παράρτημα Γ)
 
-- [askisi-03-1.html](luseis/askisi-03-1.html) · HTML · `<p><a href="index.html" class="logo">Δύο Ρόδες</a></p>`
-- [askisi-03-2.css](luseis/askisi-03-2.css) · CSS · `:root {`
-- [askisi-05.css](luseis/askisi-05.css) · CSS · `h1 {`
+- [askisi-03-1.html](luseis/askisi-03-1.html) · HTML · `<ul>`
+- [askisi-03-2.css](luseis/askisi-03-2.css) · CSS · `.red-fruit { color: red; }`
+- [askisi-04-1.html](luseis/askisi-04-1.html) · HTML · `<p><a href="index.html" class="logo">Δύο Ρόδες</a></p>`
+- [askisi-04-2.css](luseis/askisi-04-2.css) · CSS · `:root {`
+- [askisi-05.css](luseis/askisi-05.css) · CSS · `h2 {`

@@ -1,18 +1,8 @@
-.like {
-  padding: 10px 20px;
-  border: none;
-  border-radius: 20px;
-  background-color: lightgray;
-  font: inherit;
-  cursor: pointer;
+nav a {
   transition: background-color 0.3s, transform 0.3s;
 }
 
-.like:hover {
-  background-color: hotpink;
-  transform: scale(1.1);
-}
-
-.like:active {
-  transform: scale(0.95);
+nav a:hover {
+  background-color: #e07a2f;
+  transform: scale(1.1);       /* δοκίμασε και: font-size: 1.1em; */
 }

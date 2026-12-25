@@ -1,7 +1,10 @@
-.trips li:first-child {
-  font-weight: bold;
+/* (α) */
+fieldset:has(input:checked) {
+  background-color: honeydew;
 }
 
-.trips li:nth-child(even) {
-  background-color: lightgray;
+/* (β) */
+label:has(+ input:required)::after {
+  content: " *";
+  color: crimson;
 }

@@ -1,6 +1,6 @@
 # Κεφάλαιο 15. Grid
 
-21 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+22 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/15](https://kchalimourdas.github.io/book-html-css/15/)
 
@@ -41,13 +41,14 @@
 
 ## Ασκήσεις
 
-- [askisi-07.css](askiseis/askisi-07.css) · CSS · `body {`
+- [askisi-05.css](askiseis/askisi-05.css) · CSS · `body {`
 
 ## Λύσεις (από το Παράρτημα Γ)
 
 - [askisi-01.css](luseis/askisi-01.css) · CSS · `body {`
 - [askisi-03-1.html](luseis/askisi-03-1.html) · HTML · `<div class="keypad">`
 - [askisi-03-2.css](luseis/askisi-03-2.css) · CSS · `.keypad {`
-- [askisi-05-1.css](luseis/askisi-05-1.css) · CSS · `.page {`
-- [askisi-05-2.css](luseis/askisi-05-2.css) · CSS · `.cards {`
-- [askisi-07.css](luseis/askisi-07.css) · CSS · `body {`
+- [askisi-04-1.css](luseis/askisi-04-1.css) · CSS · `.page {`
+- [askisi-04-2.css](luseis/askisi-04-2.css) · CSS · `.cards {`
+- [askisi-05.css](luseis/askisi-05.css) · CSS · `body {`
+- [askisi-07.css](luseis/askisi-07.css) · CSS · `.mosaic {`

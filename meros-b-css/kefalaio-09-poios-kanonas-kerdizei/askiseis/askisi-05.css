@@ -1,3 +1,10 @@
-#next-ride { color: darkgreen; }
-aside p    { color: black; }
-.notice    { color: crimson; font-weight: bold; }
+#menu a {
+  background-color: teal;
+  padding: 8px 16px
+  border-radius: 6px;
+}
+
+.join {
+  background-color: orange;
+  colour: white;
+}

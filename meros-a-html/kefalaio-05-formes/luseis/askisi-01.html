@@ -1,29 +1,9 @@
-<form action="/tickets" method="POST">
-  <label for="txtFullName">Ονοματεπώνυμο:</label>
-  <input type="text" id="txtFullName" name="fullName" required>
+<form action="/news" method="POST">
+  <label for="txtName">Όνομα:</label>
+  <input type="text" id="txtName" name="name">
   <br>
   <label for="txtEmail">Email:</label>
   <input type="email" id="txtEmail" name="email" required>
   <br>
-  <label for="numTickets">Αριθμός εισιτηρίων:</label>
-  <input type="number" id="numTickets" name="tickets" min="1" max="6" value="1" required>
-  <br>
-  <label for="slDay">Ημέρα:</label>
-  <select id="slDay" name="day" required>
-    <option value="">-- Διάλεξε --</option>
-    <option value="fri">Παρασκευή</option>
-    <option value="sat">Σάββατο</option>
-    <option value="sun">Κυριακή</option>
-  </select>
-  <br>
-  <p>Θέση:</p>
-  <input type="radio" id="rdStalls" name="seat" value="stalls" checked>
-  <label for="rdStalls">Πλατεία</label>
-  <input type="radio" id="rdBalcony" name="seat" value="balcony">
-  <label for="rdBalcony">Εξώστης</label>
-  <br>
-  <input type="checkbox" id="chkNews" name="news" value="yes">
-  <label for="chkNews">Θέλω να λαμβάνω νέα για τις επόμενες παραστάσεις</label>
-  <br>
-  <button type="submit">Κράτηση</button>
+  <button type="submit">Εγγραφή</button>
 </form>

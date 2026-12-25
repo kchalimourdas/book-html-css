@@ -1,17 +1,14 @@
-.menu a {
-  color: white;
-  text-decoration: none;
+.quiz {
+  counter-reset: question;
+  column-count: 2;
+  column-gap: 40px;
 }
 
-.menu a:visited {
-  color: lightgray;
+.quiz h3 {
+  counter-increment: question;
 }
 
-.menu a:hover {
-  color: var(--accent);
-}
-
-.card p {
-  line-height: 1.5;
-  font-weight: bold;
+.quiz h3::before {
+  content: "Ερώτηση " counter(question) ". ";
+  color: #1f6f78;
 }

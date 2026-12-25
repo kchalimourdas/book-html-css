@@ -4,7 +4,7 @@
 
 **Κωνσταντίνος Χαλιμούρδας**
 
-Όλοι οι κώδικες του βιβλίου, ένα αρχείο για κάθε πλαίσιο κώδικα: 397 συνολικά (205 HTML, 188 CSS και 4 SCSS).
+Όλοι οι κώδικες του βιβλίου, ένα αρχείο για κάθε πλαίσιο κώδικα: 405 συνολικά (209 HTML, 192 CSS και 4 SCSS).
 
 ## Πώς είναι οργανωμένα
 
@@ -30,28 +30,28 @@ LICENSE                      η άδεια χρήσης (MIT)
 
 ### Μέρος Α · HTML
 
-- [Κεφάλαιο 1. Γνωριμία με την HTML](meros-a-html/kefalaio-01-gnorimia-me-tin-html/) · 11 κώδικες
-- [Κεφάλαιο 2. Περιεχόμενο και δομή της σελίδας](meros-a-html/kefalaio-02-periechomeno-kai-domi-tis-selidas/) · 25 κώδικες
+- [Κεφάλαιο 1. Γνωριμία με την HTML](meros-a-html/kefalaio-01-gnorimia-me-tin-html/) · 12 κώδικες
+- [Κεφάλαιο 2. Περιεχόμενο και δομή της σελίδας](meros-a-html/kefalaio-02-periechomeno-kai-domi-tis-selidas/) · 24 κώδικες
 - [Κεφάλαιο 3. Σύνδεσμοι και πολυμέσα](meros-a-html/kefalaio-03-syndesmoi-kai-polymesa/) · 17 κώδικες
-- [Κεφάλαιο 4. Πίνακες](meros-a-html/kefalaio-04-pinakes/) · 9 κώδικες
-- [Κεφάλαιο 5. Φόρμες](meros-a-html/kefalaio-05-formes/) · 20 κώδικες
+- [Κεφάλαιο 4. Πίνακες](meros-a-html/kefalaio-04-pinakes/) · 11 κώδικες
+- [Κεφάλαιο 5. Φόρμες](meros-a-html/kefalaio-05-formes/) · 21 κώδικες
 - [Κεφάλαιο 6. Ενσωματώσεις, γραφικά και δημοσίευση](meros-a-html/kefalaio-06-ensomatoseis-grafika-kai-dimosiefsi/) · 11 κώδικες
 
 ### Μέρος Β · CSS
 
-- [Κεφάλαιο 7. Γνωριμία με τη CSS](meros-b-css/kefalaio-07-gnorimia-me-ti-css/) · 21 κώδικες
-- [Κεφάλαιο 8. Περισσότεροι επιλογείς](meros-b-css/kefalaio-08-perissoteroi-epilogeis/) · 20 κώδικες
-- [Κεφάλαιο 9. Ποιος κανόνας κερδίζει;](meros-b-css/kefalaio-09-poios-kanonas-kerdizei/) · 11 κώδικες
-- [Κεφάλαιο 10. Κείμενο: γραμματοσειρές και μονάδες μέτρησης](meros-b-css/kefalaio-10-keimeno-grammatoseires-kai-monades-metrisis/) · 15 κώδικες
+- [Κεφάλαιο 7. Γνωριμία με τη CSS](meros-b-css/kefalaio-07-gnorimia-me-ti-css/) · 24 κώδικες
+- [Κεφάλαιο 8. Περισσότεροι επιλογείς](meros-b-css/kefalaio-08-perissoteroi-epilogeis/) · 22 κώδικες
+- [Κεφάλαιο 9. Ποιος κανόνας κερδίζει;](meros-b-css/kefalaio-09-poios-kanonas-kerdizei/) · 13 κώδικες
+- [Κεφάλαιο 10. Κείμενο: γραμματοσειρές και μονάδες μέτρησης](meros-b-css/kefalaio-10-keimeno-grammatoseires-kai-monades-metrisis/) · 16 κώδικες
 - [Κεφάλαιο 11. Κείμενο: στυλ, λίστες και σύνδεσμοι](meros-b-css/kefalaio-11-keimeno-styl-listes-kai-syndesmoi/) · 30 κώδικες
 - [Κεφάλαιο 12. Το μοντέλο του κουτιού](meros-b-css/kefalaio-12-to-montelo-tou-koutiou/) · 29 κώδικες
-- [Κεφάλαιο 13. Διάταξη με float και position](meros-b-css/kefalaio-13-diataxi-me-float-kai-position/) · 19 κώδικες
-- [Κεφάλαιο 14. Flexbox](meros-b-css/kefalaio-14-flexbox/) · 18 κώδικες
-- [Κεφάλαιο 15. Grid](meros-b-css/kefalaio-15-grid/) · 21 κώδικες
+- [Κεφάλαιο 13. Διάταξη με float και position](meros-b-css/kefalaio-13-diataxi-me-float-kai-position/) · 18 κώδικες
+- [Κεφάλαιο 14. Flexbox](meros-b-css/kefalaio-14-flexbox/) · 21 κώδικες
+- [Κεφάλαιο 15. Grid](meros-b-css/kefalaio-15-grid/) · 22 κώδικες
 - [Κεφάλαιο 16. Χρώματα, εικόνες και διαβαθμίσεις](meros-b-css/kefalaio-16-chromata-eikones-kai-diavathmiseis/) · 29 κώδικες
-- [Κεφάλαιο 17. Κίνηση: μεταβάσεις, μετασχηματισμοί και κινούμενα σχέδια](meros-b-css/kefalaio-17-kinisi-metavaseis-metaschimatismoi-kai-kinoumena/) · 21 κώδικες
-- [Κεφάλαιο 18. Σελίδες για κάθε οθόνη (Responsive Design)](meros-b-css/kefalaio-18-selides-gia-kathe-othoni-responsive-design/) · 20 κώδικες
-- [Κεφάλαιο 19. Έτοιμα κομμάτια σελίδας](meros-b-css/kefalaio-19-etoima-kommatia-selidas/) · 19 κώδικες
+- [Κεφάλαιο 17. Κίνηση: μεταβάσεις, μετασχηματισμοί και κινούμενα σχέδια](meros-b-css/kefalaio-17-kinisi-metavaseis-metaschimatismoi-kai-kinoumena/) · 22 κώδικες
+- [Κεφάλαιο 18. Σελίδες για κάθε οθόνη (Responsive Design)](meros-b-css/kefalaio-18-selides-gia-kathe-othoni-responsive-design/) · 19 κώδικες
+- [Κεφάλαιο 19. Έτοιμα κομμάτια σελίδας](meros-b-css/kefalaio-19-etoima-kommatia-selidas/) · 21 κώδικες
 
 ### Το τελικό έργο
 
@@ -87,7 +87,7 @@ LICENSE                      η άδεια χρήσης (MIT)
 
 ## Εικόνες
 
-Ο φάκελος [`images/`](images/) έχει όλες τις εικόνες στις οποίες παραπέμπουν τα παραδείγματα. Είναι απλές εικονογραφήσεις που φτιάχτηκαν για το βιβλίο, όχι φωτογραφίες ή εξώφυλλα τρίτων: για παράδειγμα, τα `prince.jpg`, `kaplani.jpg` και `potter.jpg` της Άσκησης 3.3 είναι γενικά σχέδια βιβλίων και όχι τα πραγματικά εξώφυλλα.
+Ο φάκελος [`images/`](images/) έχει όλες τις εικόνες στις οποίες παραπέμπουν τα παραδείγματα. Είναι απλές εικονογραφήσεις που φτιάχτηκαν για το βιβλίο, όχι φωτογραφίες ή εξώφυλλα τρίτων: για παράδειγμα, τα `prince.jpg`, `kaplani.jpg` και `potter.jpg` της Άσκησης 3.5 είναι γενικά σχέδια βιβλίων και όχι τα πραγματικά εξώφυλλα.
 
 Οι διαδρομές στον κώδικα είναι όπως στο βιβλίο. Για να δεις ένα παράδειγμα με τις εικόνες του:
 

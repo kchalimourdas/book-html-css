@@ -1,6 +1,6 @@
 # Κεφάλαιο 19. Έτοιμα κομμάτια σελίδας
 
-20 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+21 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/19](https://kchalimourdas.github.io/book-html-css/19/)
 
@@ -40,13 +40,14 @@
 
 ## Ασκήσεις
 
-- [askisi-06-1.html](askiseis/askisi-06-1.html) · HTML · `<header class="site-header">`
-- [askisi-06-2.css](askiseis/askisi-06-2.css) · CSS · `.menu-toggle {`
+- [askisi-07-1.html](askiseis/askisi-07-1.html) · HTML · `<header class="site-header">`
+- [askisi-07-2.css](askiseis/askisi-07-2.css) · CSS · `.menu-toggle {`
 
 ## Λύσεις (από το Παράρτημα Γ)
 
 - [askisi-01.html](luseis/askisi-01.html) · HTML · `<nav class="side-menu">`
-- [askisi-03.css](luseis/askisi-03.css) · CSS · `table {`
-- [askisi-05-1.html](luseis/askisi-05-1.html) · HTML · `<nav class="breadcrumb">`
-- [askisi-05-2.css](luseis/askisi-05-2.css) · CSS · `.breadcrumb ol {`
-- [askisi-07.html](luseis/askisi-07.html) · HTML · `<details class="faq" open>`
+- [askisi-03.html](luseis/askisi-03.html) · HTML · `<li class="has-submenu">`
+- [askisi-05-1.html](luseis/askisi-05-1.html) · HTML · `<fieldset>`
+- [askisi-05-2.css](luseis/askisi-05-2.css) · CSS · `fieldset {`
+- [askisi-07-1.html](luseis/askisi-07-1.html) · HTML · `<header class="site-header">`
+- [askisi-07-2.css](luseis/askisi-07-2.css) · CSS · `.menu-toggle {`

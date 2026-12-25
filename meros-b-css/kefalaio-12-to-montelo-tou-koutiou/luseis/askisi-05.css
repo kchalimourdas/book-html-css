@@ -1,9 +1,8 @@
-.box {
-  height: 60px;
-  margin-bottom: 10px;
-  background-color: #1f6f78;
-}
-
-.box.middle {
-  opacity: 0.3; /* δοκίμασε και display: none; ή visibility: hidden; */
+.card {
+  box-sizing: border-box;
+  width: 300px;
+  padding: 20px;
+  border: 2px solid teal;
+  border-radius: 12px;
+  margin: 0 auto;
 }

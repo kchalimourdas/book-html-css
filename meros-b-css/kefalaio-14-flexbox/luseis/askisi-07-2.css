@@ -1,5 +1,20 @@
-.buttons {
+.chart {
   display: flex;
-  justify-content: space-between;
-  gap: 12px;
+  align-items: flex-end;           /* όλες οι μπάρες «πατάνε» κάτω */
+  gap: 10px;
+  height: 200px;
+  border-bottom: 2px solid black;
+}
+
+.day {
+  display: flex;
+  flex-direction: column;          /* μπάρα πάνω, όνομα κάτω */
+  align-items: center;
+}
+
+.bar {
+  width: 40px;
+  background-color: darkorange;
+  color: white;
+  text-align: center;
 }

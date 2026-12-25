@@ -1,6 +1,6 @@
 # Κεφάλαιο 1. Γνωριμία με την HTML
 
-11 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+12 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/1](https://kchalimourdas.github.io/book-html-css/1/)
 
@@ -52,9 +52,10 @@ _Οι οθόνες των εφαρμογών αλλάζουν συχνά. Τελ
 ## Ασκήσεις
 
 - [askisi-01.html](askiseis/askisi-01.html) · HTML · `<!DOCTYPE html>`
-- [askisi-04.html](askiseis/askisi-04.html) · HTML · `<H2>Τα μέλη μας</H2>`
+- [askisi-03.html](askiseis/askisi-03.html) · HTML · `<H2>Τα μέλη μας</H2>`
 
 ## Λύσεις (από το Παράρτημα Γ)
 
 - [askisi-01.html](luseis/askisi-01.html) · HTML · `<!DOCTYPE html>`
 - [askisi-02.html](luseis/askisi-02.html) · HTML · `<!DOCTYPE html>`
+- [askisi-03.html](luseis/askisi-03.html) · HTML · `<h2>Τα μέλη μας</h2>`

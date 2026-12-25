@@ -1,11 +1,9 @@
-.my-day {
-  width: 220px;
-  height: 220px;
-  border-radius: 50%;
-  background-image: conic-gradient(
-    slateblue 0% 33.3%,     /* ύπνος */
-    teal 33.3% 62.5%,       /* σχολείο */
-    darkorange 62.5% 75%,   /* διάβασμα */
-    gold 75% 100%           /* ελεύθερος χρόνος */
-  );
+.france {
+  background-image: linear-gradient(to right,
+    #0055a4 0% 33.3%, white 33.3% 66.6%, #ef4135 66.6% 100%);
+}
+
+.germany {
+  background-image: linear-gradient(to bottom,
+    black 0% 33.3%, #dd0000 33.3% 66.6%, #ffce00 66.6% 100%);
 }
