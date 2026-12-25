@@ -60,7 +60,7 @@ LICENSE                      η άδεια χρήσης (MIT)
 ### Παραρτήματα
 
 - [Παράρτημα Α. Μια ματιά στη Sass](parartimata/parartima-a-mia-matia-sti-sass/) · 4 κώδικες
-- [Παράρτημα Δ. Ακόμα έτοιμα κομμάτια](parartimata/parartima-d-akoma-etoima-kommatia/) · 7 κώδικες
+- [Παράρτημα Δ. Ακόμη έτοιμα κομμάτια](parartimata/parartima-d-akoma-etoima-kommatia/) · 7 κώδικες
 
 ## Βήμα βήμα
 
