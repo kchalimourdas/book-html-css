@@ -1,0 +1,11 @@
+h1 {
+  color: teal;
+}
+
+p {
+  color: dimgray;
+}
+
+.important {
+  font-weight: bold;
+}

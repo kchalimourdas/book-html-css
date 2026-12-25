@@ -1,6 +1,6 @@
 # Κεφάλαιο 7. Γνωριμία με τη CSS
 
-21 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+22 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/7](https://kchalimourdas.github.io/book-html-css/7/)
 
@@ -51,3 +51,4 @@
 
 - [askisi-03-1.html](luseis/askisi-03-1.html) · HTML · `<p><a href="index.html" class="logo">Δύο Ρόδες</a></p>`
 - [askisi-03-2.css](luseis/askisi-03-2.css) · CSS · `:root {`
+- [askisi-05.css](luseis/askisi-05.css) · CSS · `h1 {`

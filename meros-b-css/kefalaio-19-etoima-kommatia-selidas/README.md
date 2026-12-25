@@ -1,6 +1,6 @@
 # Κεφάλαιο 19. Έτοιμα κομμάτια σελίδας
 
-19 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+20 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/19](https://kchalimourdas.github.io/book-html-css/19/)
 
@@ -49,3 +49,4 @@
 - [askisi-03.css](luseis/askisi-03.css) · CSS · `table {`
 - [askisi-05-1.html](luseis/askisi-05-1.html) · HTML · `<nav class="breadcrumb">`
 - [askisi-05-2.css](luseis/askisi-05-2.css) · CSS · `.breadcrumb ol {`
+- [askisi-07.html](luseis/askisi-07.html) · HTML · `<details class="faq" open>`

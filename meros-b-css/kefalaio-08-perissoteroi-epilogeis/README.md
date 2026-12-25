@@ -1,6 +1,6 @@
 # Κεφάλαιο 8. Περισσότεροι επιλογείς
 
-20 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+21 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/8](https://kchalimourdas.github.io/book-html-css/8/)
 
@@ -47,3 +47,4 @@
 - [askisi-01.css](luseis/askisi-01.css) · CSS · `header {`
 - [askisi-03.css](luseis/askisi-03.css) · CSS · `tbody tr:nth-child(odd) {`
 - [askisi-07.css](luseis/askisi-07.css) · CSS · `/* (α) τα legend που είναι παιδιά ενός fieldset */`
+- [askisi-09.css](luseis/askisi-09.css) · CSS · `.trips li:first-child {`

@@ -1,6 +1,6 @@
 # Κεφάλαιο 9. Ποιος κανόνας κερδίζει;
 
-11 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+12 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/9](https://kchalimourdas.github.io/book-html-css/9/)
 
@@ -25,6 +25,7 @@
 - [askisi-02-2.css](askiseis/askisi-02-2.css) · CSS · `.btn.primary { background-color: teal; }`
 - [askisi-04.css](askiseis/askisi-04.css) · CSS · `#menu a {`
 - [askisi-05.css](askiseis/askisi-05.css) · CSS · `#next-ride { color: darkgreen; }`
+- [askisi-06.css](askiseis/askisi-06.css) · CSS · `.note { color: teal; }`
 
 ## Λύσεις (από το Παράρτημα Γ)
 

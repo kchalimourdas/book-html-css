@@ -1,0 +1,7 @@
+.trips li:first-child {
+  font-weight: bold;
+}
+
+.trips li:nth-child(even) {
+  background-color: lightgray;
+}
