@@ -48,6 +48,6 @@
 - [askisi-01.css](luseis/askisi-01.css) · CSS · `body {`
 - [askisi-03-1.html](luseis/askisi-03-1.html) · HTML · `<div class="keypad">`
 - [askisi-03-2.css](luseis/askisi-03-2.css) · CSS · `.keypad {`
-- [askisi-05-1.css](luseis/askisi-05-1.css) · CSS · `body {`
+- [askisi-05-1.css](luseis/askisi-05-1.css) · CSS · `.page {`
 - [askisi-05-2.css](luseis/askisi-05-2.css) · CSS · `.cards {`
 - [askisi-07.css](luseis/askisi-07.css) · CSS · `body {`

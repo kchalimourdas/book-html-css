@@ -5,7 +5,7 @@
 }
 
 .side-menu a {
-  display: block;               /* ολόκληρη η γραμμή γίνεται «κλικάρισιμη» */
+  display: block;               /* πατιέται ολόκληρη η γραμμή */
   padding: 10px 15px;
   border-left: 4px solid transparent;
   color: inherit;

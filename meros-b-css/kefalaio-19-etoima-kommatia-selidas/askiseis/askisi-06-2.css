@@ -1,5 +1,6 @@
 .menu-toggle {
-  display: none;
+  position: absolute;
+  opacity: 0;
 }
 
 .menu {

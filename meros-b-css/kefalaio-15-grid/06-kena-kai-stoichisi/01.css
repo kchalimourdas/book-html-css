@@ -3,5 +3,4 @@
   grid-template-columns: repeat(3, 60px);
   grid-auto-rows: 60px;
   gap: 8px;
-  place-items: center;
 }

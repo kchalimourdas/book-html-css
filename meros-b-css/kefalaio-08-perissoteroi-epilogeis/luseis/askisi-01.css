@@ -2,6 +2,7 @@ header {
   background-color: var(--main-color);
 }
 
-header a {
+header a,
+header .logo {
   color: white;
 }
