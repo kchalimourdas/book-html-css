@@ -1,0 +1,310 @@
+/* ===== Μεταβλητές: τα χρώματα της ομάδας ===== */
+:root {
+  --main-color: #1f6f78;      /* πετρόλ */
+  --main-dark: #0f4a50;
+  --accent: #f4a259;          /* πορτοκαλί */
+  --accent-dark: #e07a2f;
+  --bg-color: #f4f9f9;
+  --text-color: #2b2b2b;
+  --radius: 12px;
+}
+
+/* ===== Βασικά ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  line-height: 1.5;
+  color: var(--text-color);
+  background-color: var(--bg-color);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h2 {
+  color: var(--main-color);
+}
+
+/* ===== Κεφαλίδα και μενού (κινητό) ===== */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: var(--main-color);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  color: white;
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.menu-toggle {
+  position: absolute;
+  opacity: 0;            /* κρυφό, αλλά το Tab το βρίσκει */
+}
+
+.menu-toggle:focus-visible + .hamburger {
+  outline: 2px solid white;
+}
+
+.hamburger {
+  color: white;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+.menu {
+  display: none;
+  width: 100%;
+}
+
+.menu-toggle:checked ~ .menu {
+  display: block;
+}
+
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 10px 15px;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.menu a:hover,
+.menu a.active {
+  background-color: var(--main-dark);
+}
+
+/* ===== Βιτρίνα ===== */
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 320px;
+  padding: 20px;
+  text-align: center;
+  color: white;
+  background-color: var(--main-dark);
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.15)),
+    url("../images/ride.jpg");
+  background-size: cover;
+  background-position: center bottom;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 2rem;
+  text-shadow: 1px 2px 6px rgba(0, 0, 0, 0.5);
+  animation: slide-in 1s ease-out;
+}
+
+@keyframes slide-in {
+  from { opacity: 0; transform: translateX(-40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.cta {
+  display: inline-block;
+  padding: 12px 26px;
+  border-radius: 30px;
+  background-color: var(--accent-dark);
+  color: white;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: transform 0.15s, background-color 0.2s;
+}
+
+.cta:hover {
+  background-color: var(--accent);
+  transform: scale(1.05);
+}
+
+/* ===== Αριθμοί της ομάδας ===== */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin: 0;
+  padding: 15px 10px;
+  list-style: none;
+  background-color: white;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.stats strong {
+  display: block;
+  font-size: 1.6rem;
+  color: var(--accent-dark);
+}
+
+/* ===== Διάταξη (κινητό: μία στήλη) ===== */
+.container {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "main"
+    "aside";
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+main  { grid-area: main; }
+aside { grid-area: aside; }
+
+/* ===== Κάρτες διαδρομών ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  position: relative;
+  background-color: white;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.18);
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card h3,
+.card p {
+  margin: 10px 15px;
+}
+
+.level {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 3px 10px;
+  border-radius: 12px;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.easy   { background-color: seagreen; }
+.medium { background-color: darkorange; }
+.hard   { background-color: crimson; }
+
+.distance {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: var(--main-color);
+}
+
+.distance::after {
+  content: " km";
+}
+
+/* ===== Πλαϊνή στήλη ===== */
+aside {
+  align-self: start;
+  padding: 10px 20px 20px;
+  background-color: white;
+  border-top: 5px solid var(--accent);
+  border-radius: var(--radius);
+}
+
+.next-ride {
+  padding: 10px;
+  background-color: var(--bg-color);
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+details {
+  border-bottom: 1px solid #dddddd;
+}
+
+summary {
+  padding: 8px 0;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+details[open] summary {
+  color: var(--accent-dark);
+}
+
+/* ===== Υποσέλιδο ===== */
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: var(--main-dark);
+  color: white;
+}
+
+footer a {
+  color: inherit;
+}
+
+/* ===== Laptop και πάνω ===== */
+@media (min-width: 769px) {
+  .hamburger,
+  .menu-toggle {
+    display: none;
+  }
+
+  .menu {
+    display: block;
+    width: auto;
+  }
+
+  .menu ul {
+    display: flex;
+    gap: 5px;
+  }
+
+  .hero {
+    min-height: 420px;
+  }
+
+  .hero h1 {
+    font-size: 3rem;
+  }
+
+  .container {
+    grid-template-columns: 3fr 1fr;
+    grid-template-areas: "main aside";
+  }
+}

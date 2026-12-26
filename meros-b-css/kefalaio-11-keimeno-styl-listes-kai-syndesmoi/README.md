@@ -1,6 +1,6 @@
 # Κεφάλαιο 11. Κείμενο: στυλ, λίστες και σύνδεσμοι
 
-30 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+31 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/11](https://kchalimourdas.github.io/book-html-css/11/)
 
@@ -71,4 +71,5 @@
 - [askisi-01-2.css](luseis/askisi-01-2.css) · CSS · `.genre {`
 - [askisi-03.css](luseis/askisi-03.css) · CSS · `:root {`
 - [askisi-05.css](luseis/askisi-05.css) · CSS · `.card {`
+- [askisi-06.css](luseis/askisi-06.css) · CSS · `.menu a {`
 - [askisi-07.css](luseis/askisi-07.css) · CSS · `.quiz {`

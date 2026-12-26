@@ -1,6 +1,6 @@
 # Κεφάλαιο 3. Σύνδεσμοι και πολυμέσα
 
-17 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+18 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/3](https://kchalimourdas.github.io/book-html-css/3/)
 
@@ -42,11 +42,12 @@
 
 ## Ασκήσεις
 
-- [askisi-07.html](askiseis/askisi-07.html) · HTML · `<h1>Οι φωτογραφίες μας</h1>`
+- [askisi-08.html](askiseis/askisi-08.html) · HTML · `<h1>Οι φωτογραφίες μας</h1>`
 
 ## Λύσεις (από το Παράρτημα Γ)
 
 - [askisi-01.html](luseis/askisi-01.html) · HTML · `<h1>Φωτογραφίες από τις βόλτες</h1>`
-- [askisi-03.html](luseis/askisi-03.html) · HTML · `<header>`
-- [askisi-05.html](luseis/askisi-05.html) · HTML · `<h1>Τα αγαπημένα μου βιβλία</h1>`
-- [askisi-07.html](luseis/askisi-07.html) · HTML · `<h1>Οι φωτογραφίες μας</h1>`
+- [askisi-03.html](luseis/askisi-03.html) · HTML · `<head>`
+- [askisi-04.html](luseis/askisi-04.html) · HTML · `<header>`
+- [askisi-07.html](luseis/askisi-07.html) · HTML · `<h1>Οι διαδρομές μας</h1>`
+- [askisi-08.html](luseis/askisi-08.html) · HTML · `<h1>Οι φωτογραφίες μας</h1>`

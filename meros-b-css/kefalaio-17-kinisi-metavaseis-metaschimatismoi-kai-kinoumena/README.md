@@ -1,6 +1,6 @@
 # Κεφάλαιο 17. Κίνηση: μεταβάσεις, μετασχηματισμοί και κινούμενα σχέδια
 
-22 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+23 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/17](https://kchalimourdas.github.io/book-html-css/17/)
 
@@ -40,6 +40,7 @@
 
 - [askisi-01.css](luseis/askisi-01.css) · CSS · `nav a {`
 - [askisi-03.css](luseis/askisi-03.css) · CSS · `.like {`
+- [askisi-04.css](luseis/askisi-04.css) · CSS · `.card {`
 - [askisi-05-1.html](luseis/askisi-05-1.html) · HTML · `<div class="deck">`
 - [askisi-05-2.css](luseis/askisi-05-2.css) · CSS · `.deck {`
 - [askisi-07.css](luseis/askisi-07.css) · CSS · `/* Οι κάρτες σηκώνονται στο hover */`

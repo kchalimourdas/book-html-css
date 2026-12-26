@@ -1,6 +1,6 @@
 # Κεφάλαιο 10. Κείμενο: γραμματοσειρές και μονάδες μέτρησης
 
-16 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+17 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/10](https://kchalimourdas.github.io/book-html-css/10/)
 
@@ -50,6 +50,7 @@ _Οι οθόνες των εφαρμογών αλλάζουν συχνά. Τελ
 
 - [askisi-01-1.html](luseis/askisi-01-1.html) · HTML · `<p class="f1">Σάββατο πρωί, ρόδες γυρνούν</p>`
 - [askisi-01-2.css](luseis/askisi-01-2.css) · CSS · `.f1 { font-family: serif; }`
+- [askisi-02.css](luseis/askisi-02.css) · CSS · `h1 {`
 - [askisi-03.css](luseis/askisi-03.css) · CSS · `ul {`
 - [askisi-04-1.html](luseis/askisi-04-1.html) · HTML · `<link rel="stylesheet"`
 - [askisi-04-2.css](luseis/askisi-04-2.css) · CSS · `body {`

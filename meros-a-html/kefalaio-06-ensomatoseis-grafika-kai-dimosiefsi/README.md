@@ -1,6 +1,6 @@
 # Κεφάλαιο 6. Ενσωματώσεις, γραφικά και δημοσίευση
 
-11 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+12 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/6](https://kchalimourdas.github.io/book-html-css/6/)
 
@@ -73,4 +73,5 @@ _Οι οθόνες των εφαρμογών αλλάζουν συχνά. Τελ
 - [askisi-01.html](luseis/askisi-01.html) · HTML · `<h2>Σημείο συνάντησης</h2>`
 - [askisi-03.html](luseis/askisi-03.html) · HTML · `<svg width="200" height="260">`
 - [askisi-05.html](luseis/askisi-05.html) · HTML · `<button type="button" popovertarget="pack">Τι να πάρω μαζί μου;</butto…`
+- [askisi-06.html](luseis/askisi-06.html) · HTML · `<h1>Οι διαδρομές μας</h1>`
 - [askisi-07.html](luseis/askisi-07.html) · HTML · `<h2 id="greeting">Έτοιμοι;</h2>`

@@ -1,0 +1,11 @@
+nav a {
+  color: white;
+}
+
+nav a:hover {
+  color: orange;
+}
+
+tr:nth-child(even) {
+  background-color: lightgreen;
+}

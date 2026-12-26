@@ -1,6 +1,6 @@
 # Κεφάλαιο 16. Χρώματα, εικόνες και διαβαθμίσεις
 
-29 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+30 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/16](https://kchalimourdas.github.io/book-html-css/16/)
 
@@ -58,4 +58,5 @@
 - [askisi-06-1.html](luseis/askisi-06-1.html) · HTML · `<section class="hero">`
 - [askisi-06-2.css](luseis/askisi-06-2.css) · CSS · `.hero {`
 - [askisi-07.css](luseis/askisi-07.css) · CSS · `.members {`
+- [askisi-08.css](luseis/askisi-08.css) · CSS · `.hero {`
 - [askisi-09.css](luseis/askisi-09.css) · CSS · `.my-day {`
