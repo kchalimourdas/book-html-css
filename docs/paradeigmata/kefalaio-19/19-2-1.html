@@ -10,23 +10,27 @@
   flex-wrap: wrap;                     /* το μενού μπορεί να πάει σε νέα γραμμή */
   justify-content: space-between;
   align-items: center;
+  padding: 10px 20px;
   background-color: #1f6f78;           /* για να φαίνεται το λευκό ☰ */
 }
- 
+
 .hamburger { color: white; font-size: 1.8rem; cursor: pointer; }
- 
+.logo { color: white; font-size: 1.5rem; font-weight: bold; text-decoration: none; }
+
 .menu-toggle { position: absolute; opacity: 0; }  /* κρυφό, αλλά το Tab το βρίσκει */
 .menu-toggle:focus-visible + .hamburger { outline: 2px solid white; }
 .menu { display: none; width: 100%; }  /* στο κινητό το μενού είναι κρυφό */
- 
+.menu ul { display: block; list-style: none; margin: 0; padding: 0; }
+.menu a { display: block; padding: 10px 0; color: white; text-decoration: none; }
+
 .menu-toggle:checked ~ .menu {          /* ...εκτός αν πατηθεί το ☰ */
   display: block;
 }
- 
+
 @media (min-width: 769px) {
   .hamburger, .menu-toggle { display: none; }  /* στις μεγάλες οθόνες χωρίς ☰ */
   .menu { display: block; width: auto; }
-  .menu ul { display: flex; }
+  .menu ul { display: flex; gap: 24px; }
 }
   </style>
 </head>

@@ -1,12 +1,13 @@
 # Κεφάλαιο 15. Grid
 
-22 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+24 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/15](https://kchalimourdas.github.io/book-html-css/15/)
 
 ## 15.1 Η βασική ιδέα
 
 - [01.css](01-i-vasiki-idea/01.css) · CSS · `.calendar {`
+- [02.html](01-i-vasiki-idea/02.html) · HTML · `<div class="calendar">`
 
 ## 15.3 Μονάδες μέτρησης στο Grid
 
@@ -22,7 +23,8 @@
 
 ## 15.5 Τοποθέτηση με αριθμούς γραμμών
 
-- [01.css](05-topothetisi-me-arithmous-grammon/01.css) · CSS · `.trip {`
+- [01.css](05-topothetisi-me-arithmous-grammon/01.css) · CSS · `.calendar {   /* μία γραμμή ακόμη στην αρχή, για τον τίτλο */`
+- [02.html](05-topothetisi-me-arithmous-grammon/02.html) · HTML · `<div class="calendar">`
 
 ## 15.6 Κενά και στοίχιση
 

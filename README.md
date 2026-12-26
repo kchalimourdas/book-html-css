@@ -4,7 +4,7 @@
 
 **Κωνσταντίνος Χαλιμούρδας**
 
-Όλοι οι κώδικες του βιβλίου, ένα αρχείο για κάθε πλαίσιο κώδικα: 405 συνολικά (209 HTML, 192 CSS και 4 SCSS).
+Όλοι οι κώδικες του βιβλίου, ένα αρχείο για κάθε πλαίσιο κώδικα: 407 συνολικά (211 HTML, 192 CSS και 4 SCSS).
 
 ## Πώς είναι οργανωμένα
 
@@ -47,7 +47,7 @@ LICENSE                      η άδεια χρήσης (MIT)
 - [Κεφάλαιο 12. Το μοντέλο του κουτιού](meros-b-css/kefalaio-12-to-montelo-tou-koutiou/) · 29 κώδικες
 - [Κεφάλαιο 13. Διάταξη με float και position](meros-b-css/kefalaio-13-diataxi-me-float-kai-position/) · 18 κώδικες
 - [Κεφάλαιο 14. Flexbox](meros-b-css/kefalaio-14-flexbox/) · 21 κώδικες
-- [Κεφάλαιο 15. Grid](meros-b-css/kefalaio-15-grid/) · 22 κώδικες
+- [Κεφάλαιο 15. Grid](meros-b-css/kefalaio-15-grid/) · 24 κώδικες
 - [Κεφάλαιο 16. Χρώματα, εικόνες και διαβαθμίσεις](meros-b-css/kefalaio-16-chromata-eikones-kai-diavathmiseis/) · 29 κώδικες
 - [Κεφάλαιο 17. Κίνηση: μεταβάσεις, μετασχηματισμοί και κινούμενα σχέδια](meros-b-css/kefalaio-17-kinisi-metavaseis-metaschimatismoi-kai-kinoumena/) · 22 κώδικες
 - [Κεφάλαιο 18. Σελίδες για κάθε οθόνη (Responsive Design)](meros-b-css/kefalaio-18-selides-gia-kathe-othoni-responsive-design/) · 19 κώδικες

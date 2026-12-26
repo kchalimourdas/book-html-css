@@ -12,12 +12,19 @@
   background-color: #0f4a50;
   color: white;
 }
- 
-.badge {
+
+.video-cover {
+  position: relative;   /* σημείο αναφοράς για το .play */
+  width: 300px;
+}
+
+.play {
   position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
+  color: white;
+  font-size: 4rem;
 }
   </style>
 </head>
@@ -25,5 +32,9 @@
 <section class="hero">
   <h1>Δύο Ρόδες</h1>
 </section>
+<div class="video-cover">
+  <img src="../images/lake.jpg" alt="Βίντεο: ο γύρος της λίμνης" width="300">
+  <span class="play">▶</span>
+</div>
 </body>
 </html>

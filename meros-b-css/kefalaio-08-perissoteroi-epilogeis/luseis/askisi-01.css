@@ -1,5 +1,6 @@
 header {
   background-color: var(--main-color);
+  color: white;
 }
 
 header a, header .logo {

@@ -7,7 +7,8 @@
 ## 2.1 Επικεφαλίδες, παράγραφοι και γενικά στοιχεία
 
 - [01.html](01-epikefalides-paragrafoi-kai-genika-stoicheia/01.html) · HTML · `<h1>Οδηγός για αρχάριους ποδηλάτες</h1>`
-- [02.html](01-epikefalides-paragrafoi-kai-genika-stoicheia/02.html) · HTML · `<div class="weather">`
+- [02.html](01-epikefalides-paragrafoi-kai-genika-stoicheia/02.html) · HTML · `<p>Σάββατο πρωί, ρόδες γυρνούν,<br>`
+- [03.html](01-epikefalides-paragrafoi-kai-genika-stoicheia/03.html) · HTML · `<div class="weather">`
 
 ## 2.2 Λίστες
 
@@ -26,7 +27,6 @@
 ## 2.4 Ειδικοί χαρακτήρες
 
 - [01.html](04-eidikoi-charaktires/01.html) · HTML · `<p>Στα Μαθηματικά γράφουμε 3 &lt; 5 και 7 &gt; 2.</p>`
-- [02.html](04-eidikoi-charaktires/02.html) · HTML · `<p>Σάββατο πρωί, ρόδες γυρνούν,<br>`
 
 ## 2.5 Σημασιολογικά στοιχεία σελίδας
 

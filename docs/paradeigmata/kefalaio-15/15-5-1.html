@@ -5,18 +5,64 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>15.5 Τοποθέτηση με αριθμούς γραμμών (1)</title>
   <style>
+.calendar {
+  display: grid;
+  grid-template-columns: 80px 80px 80px 80px 80px 80px 80px;  /* 7 ημέρες */
+  grid-template-rows: 40px 80px 80px 80px 80px 80px;         /* τίτλοι + 5 εβδομάδες */
+}
+
+.calendar {   /* μία γραμμή ακόμη στην αρχή, για τον τίτλο */
+  grid-template-rows: 40px 40px repeat(5, 80px);
+}
+
 .trip {
   grid-column: 3 / span 3;   /* από τη χαρακιά 3 (αρχή της Τετάρτης) για 3 ημέρες */
   grid-row: 4;               /* στην 4η γραμμή του πλέγματος */
   background-color: gold;
 }
- 
+
 .title {
   grid-column: 1 / -1;       /* από την πρώτη έως την τελευταία γραμμή: όλο το πλάτος */
 }
+
+/* μόνο για να φαίνονται τα κουτάκια */
+.calendar > div { border: 1px solid #b9c8cc; padding: 6px; }
   </style>
 </head>
 <body>
-<p>Ένα κείμενο για να δεις το αποτέλεσμα.</p>
+<div class="calendar">
+  <div class="title">Μάρτιος 2027</div>
+  <div>Δε</div><div>Τρ</div><div>Τε</div><div>Πε</div>
+  <div>Πα</div><div>Σα</div><div>Κυ</div>
+  <div>1</div>
+  <div>2</div>
+  <div>3</div>
+  <div>4</div>
+  <div>5</div>
+  <div>6</div>
+  <div>7</div>
+  <div>8</div>
+  <div>9</div>
+  <div class="trip">10-12: Εκδρομή</div>
+  <div>13</div>
+  <div>14</div>
+  <div>15</div>
+  <div>16</div>
+  <div>17</div>
+  <div>18</div>
+  <div>19</div>
+  <div>20</div>
+  <div>21</div>
+  <div>22</div>
+  <div>23</div>
+  <div>24</div>
+  <div>25</div>
+  <div>26</div>
+  <div>27</div>
+  <div>28</div>
+  <div>29</div>
+  <div>30</div>
+  <div>31</div>
+</div>
 </body>
 </html>
