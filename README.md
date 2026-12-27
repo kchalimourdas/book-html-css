@@ -4,7 +4,7 @@
 
 **Κωνσταντίνος Χαλιμούρδας**
 
-Όλοι οι κώδικες του βιβλίου, ένα αρχείο για κάθε πλαίσιο κώδικα: 421 συνολικά (216 HTML, 201 CSS και 4 SCSS).
+Όλοι οι κώδικες του βιβλίου, ένα αρχείο για κάθε πλαίσιο κώδικα: 419 συνολικά (214 HTML, 201 CSS και 4 SCSS).
 
 ## Πώς είναι οργανωμένα
 
@@ -31,7 +31,7 @@ LICENSE                      η άδεια χρήσης (MIT)
 ### Μέρος Α · HTML
 
 - [Κεφάλαιο 1. Γνωριμία με την HTML](meros-a-html/kefalaio-01-gnorimia-me-tin-html/) · 12 κώδικες
-- [Κεφάλαιο 2. Περιεχόμενο και δομή της σελίδας](meros-a-html/kefalaio-02-periechomeno-kai-domi-tis-selidas/) · 24 κώδικες
+- [Κεφάλαιο 2. Περιεχόμενο και δομή της σελίδας](meros-a-html/kefalaio-02-periechomeno-kai-domi-tis-selidas/) · 22 κώδικες
 - [Κεφάλαιο 3. Σύνδεσμοι και πολυμέσα](meros-a-html/kefalaio-03-syndesmoi-kai-polymesa/) · 18 κώδικες
 - [Κεφάλαιο 4. Πίνακες](meros-a-html/kefalaio-04-pinakes/) · 12 κώδικες
 - [Κεφάλαιο 5. Φόρμες](meros-a-html/kefalaio-05-formes/) · 21 κώδικες

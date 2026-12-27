@@ -1,6 +1,6 @@
 # Κεφάλαιο 2. Περιεχόμενο και δομή της σελίδας
 
-24 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
+22 κώδικες από το βιβλίο «Φτιάχνω τη δική μου ιστοσελίδα με HTML και CSS».
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/2](https://kchalimourdas.github.io/book-html-css/2/)
 
@@ -14,11 +14,9 @@
 
 - [01.html](02-listes/01.html) · HTML · `<h2>Τι βάζω στο σακίδιο</h2>`
 - [02.html](02-listes/02.html) · HTML · `<h2>Πώς φουσκώνω το λάστιχο</h2>`
-- [03.html](02-listes/03.html) · HTML · `<h2>Αντίστροφη μέτρηση για την εκκίνηση</h2>`
-- [04.html](02-listes/04.html) · HTML · `<h2>Η υπόλοιπη κατάταξη</h2>`
-- [05.html](02-listes/05.html) · HTML · `<h2>Τελική κατάταξη</h2>`
-- [06.html](02-listes/06.html) · HTML · `<dl>`
-- [07.html](02-listes/07.html) · HTML · `<ul>`
+- [03.html](02-listes/03.html) · HTML · `<h2>Η υπόλοιπη κατάταξη</h2>`
+- [04.html](02-listes/04.html) · HTML · `<dl>`
+- [05.html](02-listes/05.html) · HTML · `<ul>`
 
 ## 2.3 Σημασιολογικά στοιχεία κειμένου
 
