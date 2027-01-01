@@ -10,14 +10,25 @@
   transform: rotate(-4deg);
   transition: transform 0.3s;
 }
- 
+
 .polaroid:hover {
   transform: rotate(0deg) scale(1.15);
   z-index: 10;
 }
+
+/* ----- Μόνο για τη δοκιμή, δεν υπάρχει στο βιβλίο ----- */
+.polaroid {
+  display: inline-block;
+  margin: 20px 10px;
+}
+.polaroid img {
+  width: 220px;
+  display: block;
+}
   </style>
 </head>
 <body>
+<div role="note" style="margin: 0 0 16px; padding: 10px 14px; border-left: 4px solid #e0533d; background-color: #f8f6f1; color: #1e2a3a; font: 16px/1.5 sans-serif;">Πέρασε το ποντίκι πάνω από κάθε φωτογραφία.</div>
 <div class="photos">
   <figure class="polaroid"><img src="../images/lake.jpg" alt="Λίμνη"></figure>
   <figure class="polaroid"><img src="../images/forest.jpg" alt="Δάσος"></figure>

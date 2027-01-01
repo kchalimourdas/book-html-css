@@ -1,4 +1,7 @@
 /* Κινητό */
+img, iframe { max-width: 100%; }  /* τίποτα πιο πλατύ από την οθόνη */
+textarea { width: 100%; }
+
 .site-header {
   display: flex;
   flex-direction: column;      /* το μενού κάτω από τον τίτλο */

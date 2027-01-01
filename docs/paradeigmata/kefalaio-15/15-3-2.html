@@ -5,14 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>15.3 Μονάδες μέτρησης στο Grid (2)</title>
   <style>
-grid-template-columns: 220px 1fr;  /* πλαϊνή στήλη 220px, η κύρια παίρνει τα υπόλοιπα */
+.dashboard {
+  display: grid;
+  grid-template-columns: 220px 1fr;  /* πλαϊνή στήλη 220px, η κύρια παίρνει τα υπόλοιπα */
+}
+
+/* ----- Μόνο για τη δοκιμή, δεν υπάρχει στο βιβλίο ----- */
+.dashboard div { padding: 10px; background-color: #cfe3e5; }
+.dashboard div + div { background-color: #ffe9d2; }
   </style>
 </head>
 <body>
+<div role="note" style="margin: 0 0 16px; padding: 10px 14px; border-left: 4px solid #e0533d; background-color: #f8f6f1; color: #1e2a3a; font: 16px/1.5 sans-serif;">Άλλαξε το πλάτος του παραθύρου: η πλαϊνή στήλη μένει 220px και αλλάζει μόνο η κύρια.</div>
 <div class="dashboard">
-  <div>Μέλη</div>
-  <div>Βόλτες του μήνα</div>
-  <div>Καιρός</div>
+  <div>Πλαϊνή στήλη</div>
+  <div>Κύρια στήλη</div>
 </div>
 </body>
 </html>

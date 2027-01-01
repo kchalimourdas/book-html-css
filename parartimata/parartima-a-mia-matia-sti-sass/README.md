@@ -36,6 +36,6 @@ _Οι οθόνες των εφαρμογών αλλάζουν συχνά. Τελ
 ## Εισαγωγή
 
 - [01.scss](00-eisagogi/01.scss) · SCSS · `$team-color: #1f6f78;`
-- [02.scss](00-eisagogi/02.scss) · SCSS · `.site-header {`
+- [02.scss](00-eisagogi/02.scss) · SCSS · `/* στο ίδιο αρχείο: το $team-color ορίστηκε στο προηγούμενο παράδειγμα…`
 - [03.scss](00-eisagogi/03.scss) · SCSS · `@mixin badge($color) {`
 - [04.scss](00-eisagogi/04.scss) · SCSS · `.button { padding: 10px 20px; border-radius: 6px; }`

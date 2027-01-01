@@ -4,13 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>9.2 Σειρά εμφάνισης (1)</title>
+  <link rel="stylesheet" href="../styles/reset.css">
+  <link rel="stylesheet" href="../styles/style.css">
   <style>
 .badge { background-color: gold; }
 .badge { background-color: tomato; }  /* ίδια εξειδίκευση, γράφτηκε μετά: κερδίζει */
+
+/* ----- Μόνο για τη δοκιμή, δεν υπάρχει στο βιβλίο ----- */
+.badge {
+  padding: 3px 10px;
+}
   </style>
 </head>
 <body>
-<link rel="stylesheet" href="styles/reset.css">
-<link rel="stylesheet" href="styles/style.css">
+<div role="note" style="margin: 0 0 16px; padding: 10px 14px; border-left: 4px solid #e0533d; background-color: #f8f6f1; color: #1e2a3a; font: 16px/1.5 sans-serif;">Και οι δύο κανόνες αφορούν την ίδια κλάση. Κερδίζει αυτός που γράφτηκε τελευταίος, το <b>tomato</b>. Με την ίδια λογική, το style.css συνδέεται μετά το reset.css.</div>
+<p><span class="badge">Νέο</span> Βόλτα στο δάσος την Κυριακή.</p>
 </body>
 </html>

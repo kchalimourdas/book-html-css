@@ -1,0 +1,6 @@
+/* Μηδενίζει τα κενά που βάζει μόνος του ο browser (ενότητα 7.6) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}

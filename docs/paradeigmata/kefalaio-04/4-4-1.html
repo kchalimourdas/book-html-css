@@ -4,6 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>4.4 Στήλες και προσβασιμότητα (1)</title>
+  <style>
+/* ----- Μόνο για τη δοκιμή, δεν υπάρχει στο βιβλίο ----- */
+.km {
+  background-color: #ffe9d2;   /* όλη η στήλη με τα χιλιόμετρα, από έναν κανόνα */
+}
+  </style>
 </head>
 <body>
 <table>
@@ -12,7 +18,22 @@
     <col>
     <col class="km">
   </colgroup>
-  ...
+  <thead>
+    <tr>
+      <th>Μέλος</th><th>Βόλτες</th><th>Χιλιόμετρα</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Άννα</th><td>4</td><td>62</td>
+    </tr>
+    <tr>
+      <th>Γιάννης</th><td>3</td><td>48</td>
+    </tr>
+    <tr>
+      <th>Δανάη</th><td>4</td><td>71</td>
+    </tr>
+  </tbody>
 </table>
 </body>
 </html>

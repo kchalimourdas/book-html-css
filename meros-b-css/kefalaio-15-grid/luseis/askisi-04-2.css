@@ -3,3 +3,7 @@
   grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
   gap: 20px;
 }
+
+.card img {
+  width: 100%;      /* η φωτογραφία χωρά ακριβώς στην κάρτα της */
+}

@@ -4,6 +4,13 @@
 
 Τα παραδείγματα του κεφαλαίου σε λειτουργία, έτοιμα να ανοίξουν στον browser: [kchalimourdas.github.io/book-html-css/3](https://kchalimourdas.github.io/book-html-css/3/)
 
+## Βίντεο και ήχος για δοκιμή
+
+Για τις ενότητες 3.6 και 3.7 μπορείς να χρησιμοποιήσεις τα δικά σου αρχεία ή αυτά εδώ. Βάλ' τα στους φακέλους `videos` και `audio` δίπλα στη σελίδα σου:
+
+- [downhill.mp4](../../docs/paradeigmata/videos/downhill.mp4) και [downhill.webm](../../docs/paradeigmata/videos/downhill.webm) · βίντεο 6 δευτερολέπτων, χωρίς ήχο
+- [podcast-ep1.mp3](../../docs/paradeigmata/audio/podcast-ep1.mp3) · μια μικρή μελωδία 6 δευτερολέπτων
+
 ## 3.1 Υπερσύνδεσμοι
 
 - [01.html](01-ypersyndesmoi/01.html) · HTML · `<a href="routes.html">Δες τις διαδρομές μας</a>`

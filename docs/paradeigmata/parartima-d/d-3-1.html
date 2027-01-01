@@ -8,20 +8,20 @@
 form {
   accent-color: #e07a2f;
 }
- 
+
 input,
 textarea {
   caret-color: #e07a2f;
 }
- 
+
 textarea {
   resize: vertical;
 }
- 
+
 button {
   cursor: pointer;
 }
- 
+
 button:disabled {
   cursor: not-allowed;
   opacity: 0.5;
@@ -29,6 +29,14 @@ button:disabled {
   </style>
 </head>
 <body>
-<p>Ένα κείμενο για να δεις το αποτέλεσμα.</p>
+<div role="note" style="margin: 0 0 16px; padding: 10px 14px; border-left: 4px solid #e0533d; background-color: #f8f6f1; color: #1e2a3a; font: 16px/1.5 sans-serif;">Πρόσεξε το πορτοκαλί στο κουτάκι και στη μπάρα, κάνε κλικ στο όνομα για να δεις τον δρομέα, και τράβα τη γωνία των σχολίων.</div>
+<form>
+  <p><input type="checkbox" id="helmet" checked> <label for="helmet">Έχω κράνος</label></p>
+  <p><label for="level">Πόσο καλά κάνεις ποδήλατο;</label> <input type="range" id="level" min="1" max="5"></p>
+  <p><label for="name">Όνομα:</label> <input type="text" id="name"></p>
+  <p><label for="notes">Σχόλια:</label><br><textarea id="notes" rows="3" cols="30"></textarea></p>
+  <button type="button">Αποστολή</button>
+  <button type="button" disabled>Έκλεισαν οι εγγραφές</button>
+</form>
 </body>
 </html>

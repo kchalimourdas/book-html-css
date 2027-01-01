@@ -3,7 +3,7 @@
   --main-color: #1f6f78;      /* πετρόλ */
   --main-dark: #0f4a50;
   --accent: #f4a259;          /* πορτοκαλί */
-  --accent-dark: #e07a2f;
+  --accent-dark: #b85a14;     /* σκούρο, για λευκά γράμματα */
   --bg-color: #f4f9f9;
   --text-color: #2b2b2b;
   --radius: 12px;
@@ -138,7 +138,7 @@ h2 {
 }
 
 .cta:hover {
-  background-color: var(--accent);
+  background-color: var(--main-color);
   transform: scale(1.05);
 }
 
@@ -220,8 +220,8 @@ aside { grid-area: aside; }
   text-transform: uppercase;
 }
 
-.easy   { background-color: seagreen; }
-.medium { background-color: darkorange; }
+.easy   { background-color: #1f7a45; }
+.medium { background-color: var(--accent-dark); }
 .hard   { background-color: crimson; }
 
 .distance {
@@ -306,5 +306,13 @@ footer a {
   .container {
     grid-template-columns: 3fr 1fr;
     grid-template-areas: "main aside";
+  }
+}
+
+/* ===== Λιγότερη κίνηση, για όσους την έχουν ζητήσει ===== */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
   }
 }

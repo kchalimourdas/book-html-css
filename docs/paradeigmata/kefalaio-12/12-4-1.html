@@ -9,17 +9,27 @@
   width: 95%;
   max-width: 1100px;
 }
- 
+
 .button {
   min-width: 120px;
 }
- 
+
 img {
   max-width: 100%;
+}
+
+/* ----- Μόνο για τη δοκιμή, δεν υπάρχει στο βιβλίο ----- */
+.page {
+  border: 2px dashed #1f6f78;
 }
   </style>
 </head>
 <body>
-<p>Ένα κείμενο για να δεις το αποτέλεσμα.</p>
+<div role="note" style="margin: 0 0 16px; padding: 10px 14px; border-left: 4px solid #e0533d; background-color: #f8f6f1; color: #1e2a3a; font: 16px/1.5 sans-serif;">Το κουμπί «OK» έχει πλάτος 120px, αν και η λέξη είναι μικρή. Στένεψε το παράθυρο και δες ότι η φωτογραφία μικραίνει μαζί του.</div>
+<div class="page">
+  <p>Το κουτί με τη διακεκομμένη γραμμή είναι το .page.</p>
+  <img src="../images/ride.jpg" alt="Ποδήλατα στο ηλιοβασίλεμα">
+  <p><button type="button" class="button">OK</button> <button type="button" class="button">Κάνε εγγραφή τώρα</button></p>
+</div>
 </body>
 </html>

@@ -8,9 +8,25 @@
 article {
   display: flow-root;   /* ο σύγχρονος τρόπος */
 }
+
+/* ----- Μόνο για τη δοκιμή, δεν υπάρχει στο βιβλίο ----- */
+/* από την ενότητα 13.2 */
+.float-left {
+  float: left;
+  width: 180px;
+  margin: 0 15px 10px 0;
+}
+
+article {
+  border: 2px dashed #1f6f78;
+}
   </style>
 </head>
 <body>
-<p>Ένα κείμενο για να δεις το αποτέλεσμα.</p>
+<article>
+  <img src="../images/lighthouse.jpg" alt="Ο φάρος" class="float-left">
+  <p>Η παραλιακή διαδρομή τελειώνει στον παλιό φάρο.</p>
+</article>
+<p>Το περίγραμμα αγκαλιάζει όλη τη φωτογραφία. Σβήσε το display: flow-root με το Inspect και δες τη διαφορά.</p>
 </body>
 </html>

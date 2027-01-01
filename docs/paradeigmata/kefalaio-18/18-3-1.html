@@ -6,6 +6,13 @@
   <title>18.3 Η δήλωση viewport (1)</title>
 </head>
 <body>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<div role="note" style="margin: 0 0 16px; padding: 10px 14px; border-left: 4px solid #e0533d; background-color: #f8f6f1; color: #1e2a3a; font: 16px/1.5 sans-serif;">Η γραμμή του παραδείγματος είναι στο <b>head</b> και δεν φαίνεται. Άνοιξε τη σελίδα στο κινητό σου: με τη δήλωση viewport το πλάτος είναι περίπου 400px. Χωρίς αυτήν θα ήταν περίπου 1000px, με μικροσκοπικά γράμματα.</div>
+<h1>Οι διαδρομές μας</h1>
+<p>Πλάτος της σελίδας τώρα: <b id="w"></b></p>
+<script>
+  function show() { document.getElementById("w").textContent = window.innerWidth + "px"; }
+  show();
+  window.addEventListener("resize", show);
+</script>
 </body>
 </html>

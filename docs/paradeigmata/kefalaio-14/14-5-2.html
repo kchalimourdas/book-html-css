@@ -8,9 +8,22 @@
 .urgent {
   order: -1;    /* πάει πρώτο, πριν από όλα τα άλλα */
 }
+
+/* ----- Μόνο για τη δοκιμή, δεν υπάρχει στο βιβλίο ----- */
+.news {
+  display: flex;
+  gap: 10px;
+}
+.news div    { padding: 10px; background-color: #cfe3e5; }
+.news .urgent { background-color: #ffe9d2; }
   </style>
 </head>
 <body>
-<p>Ένα κείμενο για να δεις το αποτέλεσμα.</p>
+<div role="note" style="margin: 0 0 16px; padding: 10px 14px; border-left: 4px solid #e0533d; background-color: #f8f6f1; color: #1e2a3a; font: 16px/1.5 sans-serif;">Στην HTML η αλλαγή ώρας είναι γραμμένη τελευταία. Με το order: -1 εμφανίζεται πρώτη.</div>
+<div class="news">
+  <div>Νέες φανέλες</div>
+  <div>Φωτογραφίες από το δάσος</div>
+  <div class="urgent">Αλλαγή ώρας: 9:30!</div>
+</div>
 </body>
 </html>

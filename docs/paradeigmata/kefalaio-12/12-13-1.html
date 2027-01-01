@@ -8,19 +8,36 @@
 .gone {
   display: none;
 }
- 
+
 .invisible {
   visibility: hidden;
 }
- 
+
 .transparent {
   opacity: 0;
+}
+
+/* ----- Μόνο για τη δοκιμή, δεν υπάρχει στο βιβλίο ----- */
+.demo {
+  margin-bottom: 12px;
+  border: 2px dashed #1f6f78;
+  padding: 6px 10px;
 }
   </style>
 </head>
 <body>
-<p class="gone">Δεν πιάνω χώρο.</p>
-<p class="invisible">Πιάνω χώρο, αλλά δεν φαίνομαι.</p>
-<p class="transparent">Είμαι διάφανος, αλλά μπορείς να με πατήσεις.</p>
+<div role="note" style="margin: 0 0 16px; padding: 10px 14px; border-left: 4px solid #e0533d; background-color: #f8f6f1; color: #1e2a3a; font: 16px/1.5 sans-serif;">Κάθε κουτί έχει μέσα του μία κρυμμένη παράγραφο. Στο πρώτο δεν έμεινε χώρος για αυτήν· στα άλλα δύο ο χώρος της υπάρχει, αλλά είναι άδειος.</div>
+<div class="demo">
+  <b>display: none</b>
+  <p class="gone">Δεν πιάνω χώρο.</p>
+</div>
+<div class="demo">
+  <b>visibility: hidden</b>
+  <p class="invisible">Πιάνω χώρο, αλλά δεν φαίνομαι.</p>
+</div>
+<div class="demo">
+  <b>opacity: 0</b>
+  <p class="transparent">Είμαι διάφανος, αλλά μπορείς να με πατήσεις.</p>
+</div>
 </body>
 </html>

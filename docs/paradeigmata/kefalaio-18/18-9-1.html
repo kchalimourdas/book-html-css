@@ -10,16 +10,27 @@
   flex-wrap: wrap;
   gap: 12px;
 }
- 
+
 @supports (display: grid) {
   .gallery {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
   }
 }
+
+/* ----- Μόνο για τη δοκιμή, δεν υπάρχει στο βιβλίο ----- */
+.gallery img {
+  width: 100%;
+}
   </style>
 </head>
 <body>
-<p>Ένα κείμενο για να δεις το αποτέλεσμα.</p>
+<div class="gallery">
+  <img src="../images/ride.jpg" alt="Βόλτα">
+  <img src="../images/lake.jpg" alt="Λίμνη">
+  <img src="../images/forest.jpg" alt="Δάσος">
+  <img src="../images/coast.jpg" alt="Παραλία">
+  <img src="../images/hill.jpg" alt="Λόφος">
+</div>
 </body>
 </html>
