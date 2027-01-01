@@ -5,5 +5,5 @@
   background-color: $color;
 }
 
-.easy { @include badge(seagreen); }
+.easy { @include badge(darkgreen); }
 .hard { @include badge(crimson); }
