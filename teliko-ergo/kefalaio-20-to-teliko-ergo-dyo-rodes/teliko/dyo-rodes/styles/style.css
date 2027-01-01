@@ -274,9 +274,7 @@ footer {
   color: white;
 }
 
-footer a {
-  color: inherit;
-}
+footer a { color: inherit; }
 
 /* ===== Laptop και πάνω ===== */
 @media (min-width: 769px) {
@@ -311,8 +309,5 @@ footer a {
 
 /* ===== Λιγότερη κίνηση, για όσους την έχουν ζητήσει ===== */
 @media (prefers-reduced-motion: reduce) {
-  * {
-    animation: none !important;
-    transition: none !important;
-  }
+  * { animation: none !important; transition: none !important; }
 }
